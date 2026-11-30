@@ -1,3 +1,4 @@
+import QtQuick
 import QtQuick.Controls
 
 import org.mauikit.controls as Maui
@@ -5,15 +6,37 @@ import org.mauikit.controls as Maui
 Maui.InfoDialog
 {
     id: control
+    padding: 0
+    spacing: Maui.Style.space.small
+    width: parent ? Math.min(implicitWidth, parent.width - leftMargin - rightMargin) : implicitWidth
+    height: parent ? Math.min(implicitHeight, parent.height - topMargin - bottomMargin) : implicitHeight
+    Binding
+    {
+        target: control.contentItem
+        property: "rightPadding"
+        value: Maui.Style.contentMargins + control.contentItem.effectiveScrollBarWidth
+    }
+    Binding
+    {
+        target: control.footer
+        property: "padding"
+        value: Maui.Style.contentMargins
+    }
 
     title: i18n("Shortcuts")
 
     Maui.SectionGroup
     {
+        template.leftPadding: 0
+        leftPadding: 0
+        rightPadding: 0
         title: i18n("General")
 
         Maui.FlexSectionItem
         {
+            flat: true
+            leftPadding: 0
+            rightPadding: 0
             label1.text: i18n("Open Files")
 
             Maui.ToolActions
@@ -28,6 +51,9 @@ Maui.InfoDialog
 
         Maui.FlexSectionItem
         {
+            flat: true
+            leftPadding: 0
+            rightPadding: 0
             label1.text: i18n("Recent Files")
 
             Maui.ToolActions
@@ -43,6 +69,9 @@ Maui.InfoDialog
 
         Maui.FlexSectionItem
         {
+            flat: true
+            leftPadding: 0
+            rightPadding: 0
             label1.text: i18n("New Document")
 
             Maui.ToolActions
@@ -57,6 +86,9 @@ Maui.InfoDialog
 
         Maui.FlexSectionItem
         {
+            flat: true
+            leftPadding: 0
+            rightPadding: 0
             label1.text: i18n("Close Tab")
 
             Maui.ToolActions
@@ -71,6 +103,9 @@ Maui.InfoDialog
 
         Maui.FlexSectionItem
         {
+            flat: true
+            leftPadding: 0
+            rightPadding: 0
             label1.text: i18n("Show Shortcuts")
 
             Maui.ToolActions
@@ -85,6 +120,9 @@ Maui.InfoDialog
 
         Maui.FlexSectionItem
         {
+            flat: true
+            leftPadding: 0
+            rightPadding: 0
             label1.text: i18n("Settings")
 
             Maui.ToolActions
@@ -100,10 +138,16 @@ Maui.InfoDialog
 
     Maui.SectionGroup
     {
+        template.leftPadding: 0
+        leftPadding: 0
+        rightPadding: 0
         title: i18n("Document")
 
         Maui.FlexSectionItem
         {
+            flat: true
+            leftPadding: 0
+            rightPadding: 0
             label1.text: i18n("Save")
 
             Maui.ToolActions
@@ -118,6 +162,9 @@ Maui.InfoDialog
 
         Maui.FlexSectionItem
         {
+            flat: true
+            leftPadding: 0
+            rightPadding: 0
             label1.text: i18n("Save As")
 
             Maui.ToolActions
@@ -133,6 +180,9 @@ Maui.InfoDialog
 
         Maui.FlexSectionItem
         {
+            flat: true
+            leftPadding: 0
+            rightPadding: 0
             label1.text: i18n("Find")
 
             Maui.ToolActions
@@ -147,6 +197,9 @@ Maui.InfoDialog
 
         Maui.FlexSectionItem
         {
+            flat: true
+            leftPadding: 0
+            rightPadding: 0
             label1.text: i18n("Replace")
 
             Maui.ToolActions
@@ -161,6 +214,9 @@ Maui.InfoDialog
 
         Maui.FlexSectionItem
         {
+            flat: true
+            leftPadding: 0
+            rightPadding: 0
             label1.text: i18n("Go to Line")
 
             Maui.ToolActions
@@ -175,6 +231,9 @@ Maui.InfoDialog
 
         Maui.FlexSectionItem
         {
+            flat: true
+            leftPadding: 0
+            rightPadding: 0
             label1.text: i18n("Toggle Document Stats")
 
             Maui.ToolActions
@@ -190,10 +249,16 @@ Maui.InfoDialog
 
     Maui.SectionGroup
     {
+        template.leftPadding: 0
+        leftPadding: 0
+        rightPadding: 0
         title: i18n("View")
 
         Maui.FlexSectionItem
         {
+            flat: true
+            leftPadding: 0
+            rightPadding: 0
             label1.text: i18n("Toggle Split View")
 
             Maui.ToolActions
@@ -207,6 +272,9 @@ Maui.InfoDialog
 
         Maui.FlexSectionItem
         {
+            flat: true
+            leftPadding: 0
+            rightPadding: 0
             label1.text: i18n("Close Recent Files View")
 
             Maui.ToolActions

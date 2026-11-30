@@ -101,6 +101,8 @@ Loader
         footerMargins: Maui.Style.defaultPadding
         footerContainer.leftMargin: leftMargin
         footerContainer.rightMargin: rightMargin
+        footBar.leftPadding: footBar.padding - 6
+        footBar.rightPadding: footBar.padding - 6
         footBar.middleContent: ComboBox
         {
             id: _placesComboBox
@@ -164,7 +166,7 @@ Loader
                 }
             }
 
-            onActivated:
+            onActivated: (index) =>
             {
                 const place = model.get(index)
                 if(!isNamedPlace(place))

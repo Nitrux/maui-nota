@@ -612,7 +612,54 @@ Pane
 
         Maui.InputDialog
         {
+            id: _goToLineDialog
+            padding: 0
+            spacing: Maui.Style.space.small
+            width: parent ? Math.min(implicitWidth, parent.width - leftMargin - rightMargin) : implicitWidth
+            height: parent ? Math.min(implicitHeight, parent.height - topMargin - bottomMargin) : implicitHeight
+            Binding
+            {
+                target: _goToLineDialog.contentItem
+                property: "rightPadding"
+                value: Maui.Style.contentMargins + _goToLineDialog.contentItem.effectiveScrollBarWidth
+            }
+            Binding
+            {
+                target: _goToLineDialog.footer
+                property: "padding"
+                value: Maui.Style.contentMargins
+            }
             title: i18n("Go to Line")
+            Binding
+            {
+                target: _goToLineDialog.textEntry.Maui.Controls
+                property: "title"
+                value: i18n("Line number")
+            }
+            Binding
+            {
+                target: _goToLineDialog.textEntry.Maui.Controls
+                property: "subtitle"
+                value: currentEditor ? i18n("Enter a line number from 1 to %1.", currentEditor.body.lineCount) : ""
+            }
+            Binding
+            {
+                target: _goToLineDialog.textEntry.Maui.Controls
+                property: "status"
+                value: _goToLineDialog.textEntry.acceptableInput ? Maui.Controls.Normal : Maui.Controls.Negative
+            }
+            textEntry.inputMethodHints: Qt.ImhDigitsOnly
+            textEntry.validator: IntValidator
+            {
+                bottom: 1
+                top: currentEditor ? currentEditor.body.lineCount : 1
+            }
+            Component.onCompleted:
+            {
+                const goButton = standardButton(Dialog.Ok)
+                goButton.text = i18n("Go")
+                goButton.enabled = Qt.binding(() => !!currentEditor && textEntry.acceptableInput)
+            }
             textEntry.text: currentEditor ? currentEditor.document.currentLineIndex + 1 : ""
             textEntry.placeholderText: i18n("Line number")
             onFinished: currentEditor.goToLine(text)
@@ -790,13 +837,15 @@ Pane
             return
         }
 
-        if(shouldReuseCurrentScratchTab(path))
+        const scratchSplitIndex = reusableScratchSplitIndex(path)
+        if(scratchSplitIndex >= 0)
         {
             if(root.debugSidebarFlow)
             {
                 console.log("[nota-debug] openTab reusing scratch tab", String(path))
             }
 
+            currentTab.currentIndex = scratchSplitIndex
             currentEditor.fileUrl = path
             currentEditor.forceActiveFocus()
 
@@ -848,17 +897,22 @@ Pane
         closeTab(index)
     }
 
-    function shouldReuseCurrentScratchTab(path)
+    function reusableScratchSplitIndex(path)
     {
         if(!path || path.length === 0 || !currentEditor || !currentTab)
-            return false
+            return -1
 
-        if(currentTab.count !== 1)
-            return false
+        for(var offset = 0; offset < currentTab.count; offset++)
+        {
+            const index = (currentTab.currentIndex + offset) % currentTab.count
+            const editor = currentTab.model.get(index).editor
+            if(String(editor.fileUrl).length === 0
+                    && !editor.document.modified
+                    && editor.body.length === 0)
+                return index
+        }
 
-        return String(currentEditor.fileUrl).length === 0
-                && !currentEditor.document.modified
-                && currentEditor.body.length === 0
+        return -1
     }
 
     function saveFile(path, item)

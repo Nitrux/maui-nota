@@ -8,6 +8,9 @@ Maui.SplitViewItem
 {
     id: control
 
+    background: null
+    padding: 0
+
     property alias editor : _editor
     property alias fileUrl : _editor.fileUrl
     property alias title : _editor.title

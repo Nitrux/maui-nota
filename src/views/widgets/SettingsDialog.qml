@@ -197,8 +197,31 @@ Maui.SettingsDialog
             Maui.InfoDialog
             {
                 id: _backgroundColorDialog
+                padding: 0
+                spacing: Maui.Style.space.small
+                width: parent ? Math.min(implicitWidth, parent.width - leftMargin - rightMargin) : implicitWidth
+                height: parent ? Math.min(implicitHeight, parent.height - topMargin - bottomMargin) : implicitHeight
+                Binding
+                {
+                    target: _backgroundColorDialog.contentItem
+                    property: "rightPadding"
+                    value: Maui.Style.contentMargins + _backgroundColorDialog.contentItem.effectiveScrollBarWidth
+                }
+                Binding
+                {
+                    target: _backgroundColorDialog.footer
+                    property: "padding"
+                    value: Maui.Style.contentMargins
+                }
                 title: i18n("Select Editor Background")
                 standardButtons: Dialog.Ok | Dialog.Cancel
+                Component.onCompleted:
+                {
+                    const applyButton = standardButton(Dialog.Ok)
+                    applyButton.text = i18n("Apply")
+                    applyButton.enabled = Qt.binding(() => _hexField.acceptableInput)
+                }
+                message: i18n("Choose one of the presets or type a hex color.")
                 property color pendingColor: _stylePage.backgroundColor
 
                 onOpened:
@@ -212,11 +235,15 @@ Maui.SettingsDialog
                     _stylePage.applyBackgroundColor(pendingColor)
                 }
 
-                Maui.SectionGroup
+                Maui.SectionItem
                 {
-                    title: i18n("Color")
-                    description: i18n("Choose one of the presets or type a hex color.")
                     Layout.fillWidth: true
+                    flat: true
+                    leftPadding: 0
+                    rightPadding: 0
+                    label1.text: i18n("Presets")
+                    label2.text: i18n("Select a background color from the palette.")
+                    label2.wrapMode: Text.Wrap
 
                     Maui.ColorsRow
                     {
@@ -238,23 +265,32 @@ Maui.SettingsDialog
                             _hexField.text = String(color)
                         }
                     }
+                }
 
-                    Maui.FlexSectionItem
+                Maui.FlexSectionItem
+                {
+                    flat: true
+                    wide: false
+                    leftPadding: 0
+                    rightPadding: 0
+                    label2.wrapMode: Text.Wrap
+                    label1.text: i18n("Hex")
+                    label2.text: i18n("Use #RRGGBB format.")
+
+                    Maui.TextField
                     {
-                        label1.text: i18n("Hex")
-                        label2.text: i18n("Use #RRGGBB format.")
-
-                        Maui.TextField
+                        id: _hexField
+                        inputMethodHints: Qt.ImhNoAutoUppercase | Qt.ImhNoPredictiveText
+                        validator: RegularExpressionValidator { regularExpression: /^\s*#[0-9a-fA-F]{6}\s*$/ }
+                        Maui.Controls.status: acceptableInput ? Maui.Controls.Normal : Maui.Controls.Negative
+                        Maui.Controls.subtitle: acceptableInput ? "" : i18n("Enter a color in #RRGGBB format.")
+                        Layout.fillWidth: true
+                        placeholderText: "#1e2030"
+                        onTextEdited:
                         {
-                            id: _hexField
-                            Layout.fillWidth: true
-                            placeholderText: "#1e2030"
-                            onTextEdited:
-                            {
-                                const value = text.trim()
-                                if (/^#([0-9a-fA-F]{6})$/.test(value))
-                                    _backgroundColorDialog.pendingColor = value
-                            }
+                            const value = text.trim()
+                            if (/^#([0-9a-fA-F]{6})$/.test(value))
+                                _backgroundColorDialog.pendingColor = value
                         }
                     }
                 }

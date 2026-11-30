@@ -105,6 +105,22 @@ Maui.ApplicationWindow
     Maui.InfoDialog
     {
         id: _closeDialog
+        padding: 0
+        spacing: Maui.Style.space.small
+        width: parent ? Math.min(implicitWidth, parent.width - leftMargin - rightMargin) : implicitWidth
+        height: parent ? Math.min(implicitHeight, parent.height - topMargin - bottomMargin) : implicitHeight
+        Binding
+        {
+            target: _closeDialog.contentItem
+            property: "rightPadding"
+            value: Maui.Style.contentMargins + _closeDialog.contentItem.effectiveScrollBarWidth
+        }
+        Binding
+        {
+            target: _closeDialog.footer
+            property: "padding"
+            value: Maui.Style.contentMargins
+        }
         property bool discard : false
         property var callback : ({})
 
