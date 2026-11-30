@@ -313,6 +313,7 @@ Maui.ApplicationWindow
             visible: StackView.status !== StackView.Inactive
             sideBar.enabled: settings.enableSidebar
             sideBar.autoHide: true
+            sideBar.animationDuration: Maui.Style.units.longDuration
             sideBar.autoShow: false
             background: null
             sideBarContent: PlacesSidebar

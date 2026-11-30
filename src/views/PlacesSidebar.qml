@@ -318,6 +318,17 @@ Loader
             anchors.fill: parent
             currentPath: FB.FM.homePath()
             settings.viewType : FB.FMList.LIST_VIEW
+            headBar.leftPadding: 6
+            headBar.rightPadding: 6
+            headBar.forceCenterMiddleContent: false
+            headBar.leftLayout.visible: browserView.isSearchView
+            headBar.leftContent: ToolSeparator
+            {
+                visible: browserView.isSearchView
+                height: Maui.Style.space.medium
+                topPadding: 0
+                bottomPadding: 0
+            }
             headBar.rightLayout.visible: false
             headBar.rightLayout.width: 0
             floatingFooter: false
