@@ -105,6 +105,14 @@ Maui.ApplicationWindow
     Maui.InfoDialog
     {
         id: _closeDialog
+        implicitWidth: Maui.Style.units.gridUnit * 22
+        template.iconSizeHint: 32
+        Binding
+        {
+            target: _closeDialog.footer.contentItem
+            property: "layoutDirection"
+            value: Qt.RightToLeft
+        }
         padding: 0
         spacing: Maui.Style.space.small
         width: parent ? Math.min(implicitWidth, parent.width - leftMargin - rightMargin) : implicitWidth
@@ -124,7 +132,7 @@ Maui.ApplicationWindow
         property bool discard : false
         property var callback : ({})
 
-        title: i18n("Unsaved files")
+        title: i18n("Unsaved Files")
         message: i18n("You have unsaved files. You can go back and save them or choose to discard all changes and exit.")
 
         template.iconSource: "dialog-warning"

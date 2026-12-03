@@ -197,6 +197,12 @@ Maui.SettingsDialog
             Maui.InfoDialog
             {
                 id: _backgroundColorDialog
+                Binding
+                {
+                    target: _backgroundColorDialog.footer.contentItem
+                    property: "layoutDirection"
+                    value: Qt.RightToLeft
+                }
                 padding: 0
                 spacing: Maui.Style.space.small
                 width: parent ? Math.min(implicitWidth, parent.width - leftMargin - rightMargin) : implicitWidth

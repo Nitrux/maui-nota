@@ -78,17 +78,27 @@ Pane
 
                     sourceComponent: ToolButton
                     {
-                        icon.name: _sideBarView.sideBar.visible ? "sidebar-collapse" : "sidebar-expand"
+                        id: _sidebarToggleButton
+                        property bool sidebarOpen: _sideBarView.sideBar.visible
+
+                        icon.name: sidebarOpen ? "sidebar-collapse" : "sidebar-expand"
                         onClicked: _sideBarView.sideBar.toggle()
 
                         display: isWide ? ToolButton.TextBesideIcon : ToolButton.IconOnly
 
-                        checked: _sideBarView.sideBar.visible
+                        checked: sidebarOpen
+
+                        Connections
+                        {
+                            target: _sideBarView.sideBar
+                            function onOpened() { _sidebarToggleButton.sidebarOpen = true }
+                            function onClosed() { _sidebarToggleButton.sidebarOpen = false }
+                        }
 
                         ToolTip.delay: 1000
                         ToolTip.timeout: 5000
                         ToolTip.visible: hovered
-                        ToolTip.text: i18n("Toggle side bar")
+                        ToolTip.text: i18n("Toggle Side Bar")
                     }
                 },
 
@@ -347,15 +357,25 @@ Pane
             leftContent: [
                 ToolButton
                 {
-                    icon.name: _sideBarView.sideBar.visible ? "sidebar-collapse" : "sidebar-expand"
+                    id: _footerSidebarToggleButton
+                    property bool sidebarOpen: _sideBarView.sideBar.visible
+
+                    icon.name: sidebarOpen ? "sidebar-collapse" : "sidebar-expand"
                     onClicked: _sideBarView.sideBar.toggle()
                     visible: settings.enableSidebar
-                    checked: _sideBarView.sideBar.visible
+                    checked: sidebarOpen
+
+                    Connections
+                    {
+                        target: _sideBarView.sideBar
+                        function onOpened() { _footerSidebarToggleButton.sidebarOpen = true }
+                        function onClosed() { _footerSidebarToggleButton.sidebarOpen = false }
+                    }
 
                     ToolTip.delay: 1000
                     ToolTip.timeout: 5000
                     ToolTip.visible: hovered
-                    ToolTip.text: i18n("Toggle side bar")
+                    ToolTip.text: i18n("Toggle Side Bar")
                 },
 
                 ToolSeparator
@@ -473,7 +493,7 @@ Pane
             ToolTip.delay: 1000
             ToolTip.timeout: 5000
             ToolTip.visible: hovered
-            ToolTip.text: i18n("Show tabs")
+            ToolTip.text: i18n("Show Tabs")
         }
     }
 
@@ -613,6 +633,12 @@ Pane
         Maui.InputDialog
         {
             id: _goToLineDialog
+            Binding
+            {
+                target: _goToLineDialog.footer.contentItem
+                property: "layoutDirection"
+                value: Qt.RightToLeft
+            }
             padding: 0
             spacing: Maui.Style.space.small
             width: parent ? Math.min(implicitWidth, parent.width - leftMargin - rightMargin) : implicitWidth
@@ -661,7 +687,7 @@ Pane
                 goButton.enabled = Qt.binding(() => !!currentEditor && textEntry.acceptableInput)
             }
             textEntry.text: currentEditor ? currentEditor.document.currentLineIndex + 1 : ""
-            textEntry.placeholderText: i18n("Line number")
+            textEntry.placeholderText: i18n("e.g. 42")
             onFinished: currentEditor.goToLine(text)
             onClosed: destroy()
         }
@@ -690,12 +716,21 @@ Pane
 
     readonly property Action toggleSidebarAction: Action
     {
-        icon.name: _sideBarView.sideBar.visible ? "sidebar-collapse" : "sidebar-expand"
-        text: _sideBarView.sideBar.visible ? i18n("Hide Side Bar") : i18n("Show Side Bar")
+        property bool sidebarOpen: _sideBarView.sideBar.visible
+
+        icon.name: sidebarOpen ? "sidebar-collapse" : "sidebar-expand"
+        text: sidebarOpen ? i18n("Hide Side Bar") : i18n("Show Side Bar")
         enabled: settings.enableSidebar
         checkable: true
-        checked: _sideBarView.sideBar.visible
+        checked: sidebarOpen
         onTriggered: _sideBarView.sideBar.toggle()
+    }
+
+    Connections
+    {
+        target: _sideBarView.sideBar
+        function onOpened() { control.toggleSidebarAction.sidebarOpen = true }
+        function onClosed() { control.toggleSidebarAction.sidebarOpen = false }
     }
 
     readonly property Action undoAction: Action

@@ -219,10 +219,10 @@ Loader
             ToolButton
             {
                 icon.name: "edit-find"
-                checked: browserView.headBar.visible
+                checked: browserView.settings.searchBarVisible
                 onClicked:
                 {
-                    browserView.headBar.visible = !browserView.headBar.visible
+                    browserView.settings.searchBarVisible = !browserView.settings.searchBarVisible
                 }
             },
 
@@ -315,7 +315,22 @@ Loader
         FB.FileBrowser
         {
             id: browserView
+            property real searchReveal: settings.searchBarVisible ? 1 : 0
+            Behavior on searchReveal
+            {
+                enabled: Maui.Style.enableEffects
+                NumberAnimation
+                {
+                    duration: Maui.Style.units.longDuration
+                    easing.type: Easing.InOutQuad
+                }
+            }
+
             anchors.fill: parent
+            headBar.visible: settings.searchBarVisible || searchReveal > 0
+            headBar.height: headBar.implicitHeight * searchReveal
+            headBar.opacity: searchReveal
+            headBar.clip: true
             currentPath: FB.FM.homePath()
             settings.viewType : FB.FMList.LIST_VIEW
             headBar.leftPadding: 6
@@ -332,7 +347,7 @@ Loader
             headBar.rightLayout.visible: false
             headBar.rightLayout.width: 0
             floatingFooter: false
-            listItemSize: 22
+            listItemSize: 16
             clip: true
             background: Rectangle
             {
