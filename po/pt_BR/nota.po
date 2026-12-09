@@ -6,7 +6,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: nota\n"
-"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"Report-Msgid-Bugs-To: https://github.com/Nitrux/maui-nota/issues\n"
 "POT-Creation-Date: 2025-11-17 11:51+0000\n"
 "PO-Revision-Date: 2025-08-29 09:06-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@gmail.com>\n"
@@ -16,35 +16,585 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 25.08.0\n"
+"X-Generator: TolkTolk\n"
 
-#, kde-format
-msgctxt "NAME OF TRANSLATORS"
-msgid "Your names"
-msgstr "Luiz Fernando Ranghetti"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["6a5ff4d822c21b0fb9f3bda6eda7f2a5221e0dd3bd45b34edcfd7ff4228976b9",
+# "contextual:a57baecaf2ff13602a40705f3b02f055e1f8b6c58a406331d7d66ccc2d7bf037"]]
+#: src/views/editor/Editor.qml:174
+msgid "%1 lines / %2 words"
+msgstr "%1 linhas / %2 palavras"
 
-#, kde-format
-msgctxt "EMAIL OF TRANSLATORS"
-msgid "Your emails"
-msgstr "elchevive@opensuse.org"
+#: src/views/editor/EditorView.qml:616
+msgid "About"
+msgstr "Sobre"
 
-#: main.cpp:44
-#, kde-format
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["3a04898a6b8b6e0f1e9063032a2324d1aac1ba8f00721a62692c06c02881b4ac",
+# "contextual:267ca92355ffd3cafaf7bf058c571efd64bc8740ace81b1117fc35bdbb9f59d8"]]
+#: src/views/widgets/SettingsDialog.qml:227
+msgid "Apply"
+msgstr "Aplicar"
+
+#: src/views/widgets/SettingsDialog.qml:55
+msgid "Auto Save"
+msgstr "Salvamento automático"
+
+#: src/views/widgets/SettingsDialog.qml:56
+msgid "Auto saves your file every few seconds."
+msgstr "Salva automaticamente seu arquivo a cada poucos segundos."
+
+#: src/views/widgets/SettingsDialog.qml:43
+msgid "Browse your file system from the sidebar."
+msgstr "Navegue em seu sistema de arquivos a partir da barra lateral."
+
+#: src/main.cpp:41
 msgid "Browse, create and edit text files."
 msgstr "Navegar, criar e editar arquivos de texto."
 
-#: main.cpp:49 main.cpp:50
-#, kde-format
+#: src/views/editor/Editor.qml:157
+msgid "Cancel"
+msgstr "Cancelar"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["447cd94fe7dc5129bf38de6011570adb38a2d2a25e48a9cdc0ac69d52817fb76",
+# "contextual:9ee4c744904a20395fa639d4b7e43598725c706834eba47f860b1bf300a5280c"]]
+#: src/views/widgets/SettingsDialog.qml:230
+msgid "Choose one of the presets or type a hex color."
+msgstr "Escolha um dos predefinidos ou digite uma cor hexadecimal."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["750733a7271b353ecc803a4357d4c7b925af0bf59758e20f479a849a02c1f87a",
+# "contextual:2f01352385b30a515e03b454f4272b8254c00dae6ff6c297fb7bc77c14f7ef46"]]
+#: src/views/RecentView.qml:89
+msgid "Clear All"
+msgstr "Limpar Tudo"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["a7bc54a17fe24e27f7a6b772c34184a519bb4c97adc1427a7847b6fc6c494fd6",
+# "contextual:86c480d97980bc37fe4c0f56f393ae480df9c1e4c17d3c6432693bb0a32bbe0c"]]
+#: src/views/widgets/ShortcutsDialog.qml:278
+msgid "Close Recent Files View"
+msgstr "Fechar Exibição de Arquivos Recentes"
+
+#: src/views/widgets/ShortcutsDialog.qml:92
+msgid "Close Tab"
+msgstr "Fechar aba"
+
+#: src/views/widgets/SettingsDialog.qml:125
+#: src/views/widgets/SettingsDialog.qml:175
+msgid "Color Scheme"
+msgstr "Esquema de cores"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["b0c3733ebc7d6c2c9730416b0fb945e64e4d5e580fc4f7b2ff65ea701e3aebe8",
+# "contextual:a6981017457d89f0d8132ed3c5fb0aa1421f7e3fabf6e766d2eef798e627d3f9"]]
+#: src/views/widgets/SettingsDialog.qml:126
+msgid "Configure the color scheme of the editor."
+msgstr "Configure a esquema de cores do editor."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["07cf8ae9485292d528e826d9b56a306d73e7f09bdeb5d0832db5fc26c1f6b7b6",
+# "contextual:c57aaad9d8b8f8290f1a734e2d8d63b380e6b961fb7a112f4d3d81e1ba3ac8c5"]]
+#: src/views/PlacesSidebar.qml:472
+msgid "Copy Location"
+msgstr "Copiar Localização"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["e09bbccf89db57248cbe28ec5c8139de4490da56f08c7c6427fddb896c6233ff",
+# "contextual:6fa311faee7f10ed55173b329c68d6663d36a6babb92bc320c9123c70732df2c"]]
+#: src/views/editor/EditorView.qml:331
+msgid "Create or open a text file."
+msgstr "Criar ou abrir um arquivo de texto."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["178b5478501ba0c2f0ea50ec50a963e51304d7b0b545903cde84704340e853ec",
+# "contextual:11ace3e815986437a5b60eec4a95eac8677a7ed5b12778e014c97aff66c4f61f"]]
+#: src/views/widgets/SettingsDialog.qml:309
+msgid "Current: %1"
+msgstr "Atual: %1"
+
+#: src/views/PlacesSidebar.qml:265
+msgid "Date"
+msgstr "Data"
+
+#: src/main.cpp:46 src/main.cpp:47 src/main.cpp:48
 msgid "Developer"
 msgstr "Desenvolvedor"
 
-#: main.qml:104
-#, kde-format
-msgid "Unsaved files"
+#: src/views/widgets/SettingsDialog.qml:140
+msgid "Display"
+msgstr "Tela"
+
+#: src/views/widgets/SettingsDialog.qml:87
+msgid "Display the line numbers on the left side."
+msgstr "Mostrar os números de linha no lado esquerdo."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["cf4279e00d074e4c283a383f6c138722883af7eb9e7161daae1e6f7993858cf1",
+# "contextual:24bb3362337cbe6b7e1dabc23ea384533d286a29091f867e1833ecdd33947361"]]
+#: src/views/widgets/ShortcutsDialog.qml:144
+msgid "Document"
+msgstr "Documento"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["78ab30befe8cf50b0e317709d65e343e5c023104f27f701ed255e5131f4b9a2f",
+# "contextual:b90cc2d417f8c440a36c5384ad4d9ace48a7098a8dd90c13e0f061a3b5b54c87"]]
+#: src/views/editor/EditorView.qml:796
+msgid "Document Stats"
+msgstr "Estatísticas do documento"
+
+#: src/views/widgets/SettingsDialog.qml:82
+msgid "Editor"
+msgstr "Editor"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["720027929359fbe69fc2fb7bf3b1996b0ffb675406bb4175b4b6326fd2129139",
+# "contextual:7812c658609c212e94b16c851bc0ff8e096c16c3da6926fcf087c2822be884d4"]]
+#: src/views/widgets/SettingsDialog.qml:308
+msgid "Editor Background"
+msgstr "Fundo do editor"
+
+#: src/views/widgets/SettingsDialog.qml:113
+msgid "Enable syntax highlighting for supported languages."
+msgstr "Habilitar o realce de sintaxe para as linguagens suportados."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["711fb17120a49fdd42e40b08c43b90959c77f8997dde4456053b329dd3bfcac4",
+# "contextual:075f02ad5aad6b6e91806009a12226da03ba13845562eb365bbad9776085fae9"]]
+#: src/views/widgets/SettingsDialog.qml:292
+msgid "Enter a color in #RRGGBB format."
+msgstr "Insira uma cor no formato #RRGGBB"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["84ebe64fb7ea6504709ad1e6204fea1837df58c84e46ee4625e7926c30a7b253",
+# "contextual:79ad4442e0432b890054f697477d189f5dadbc10906cf20eee13521d3fe0c05b"]]
+#: src/views/editor/EditorView.qml:669
+msgid "Enter a line number from 1 to %1."
+msgstr "Insira um número de linha de 1 a %1."
+
+#: src/views/widgets/DocsBrowser.qml:61
+msgid "Filter..."
+msgstr "Filtro..."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["5ee55a8b4955f863bec17b4db3c65fa723fce43d1a9163a6f562734b1f1be72f",
+# "contextual:06db9cdf7518f37d1648ace84beebf85d1e6f3c92e44adedee1830da336849d3"]]
+#: src/views/widgets/ShortcutsDialog.qml:186
+msgid "Find"
+msgstr "Localizar"
+
+#: src/views/editor/EditorView.qml:771
+msgid "Find and Replace"
+msgstr "Localizar e substituir"
+
+#: src/views/widgets/SettingsDialog.qml:18
+#: src/views/widgets/SettingsDialog.qml:145
+msgid "Font"
+msgstr "Fonte"
+
+#: src/views/widgets/SettingsDialog.qml:146
+msgid "Font family and size."
+msgstr "Família e tamanho da fonte."
+
+#: src/views/widgets/SettingsDialog.qml:38
+#: src/views/widgets/ShortcutsDialog.qml:33
+msgid "General"
+msgstr "Geral"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["460edadffdaf99dec268cd94c097b5bacb1016eee60e2a4a385260e085980b9b",
+# "contextual:89480bd8c995462c6b9c54eb45e575787bd556f8e594de773278a71ae74f2793"]]
+#: src/views/editor/EditorView.qml:686
+msgid "Go"
+msgstr "Ir"
+
+#: src/views/editor/EditorView.qml:658 src/views/editor/EditorView.qml:779
+#: src/views/widgets/ShortcutsDialog.qml:220
+msgid "Go to Line"
+msgstr "Ir para a linha"
+
+#: src/views/PlacesSidebar.qml:304
+msgid "Group"
+msgstr "Grupo"
+
+#: src/views/RecentView.qml:27
+msgid "Here you will see your recently opened files"
+msgstr "Aqui você verá seus arquivos recentemente abertos"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["51ba9460bf0f6b232cbc3ac8b732d1137b7cd5b92a62c8be3d55189cf486510b",
+# "contextual:c1409bd226f0636a76ba3091223007ab07d6322c2742b7419894615ebc665f6c"]]
+#: src/views/widgets/SettingsDialog.qml:283
+msgid "Hex"
+msgstr "Hexadecimal"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["3fadf978d2704031cccec2bf201e415f90c2b5745f80bd3be65d2c3e66b0d5ca",
+# "contextual:d22cb2c8272914685c30478ed5d65609e5829e0642bf36f5386276f2480ef524"]]
+#: src/views/PlacesSidebar.qml:235
+msgid "Hidden Files"
+msgstr "Arquivos Ocultos"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["39822eb71494c55ec6dd521735a4fd95a36928346f9ce97a70786ad1def16517",
+# "contextual:03c059d8b911e34a64d203861b45b2ef16f560e3d204036b9570496c6370d08b"]]
+#: src/views/editor/EditorView.qml:722
+msgid "Hide Side Bar"
+msgstr "Esconder a barra lateral"
+
+#: src/views/widgets/SettingsDialog.qml:86
+msgid "Line Numbers"
+msgstr "Número de linhas"
+
+#: src/views/editor/EditorView.qml:663
+msgid "Line number"
+msgstr "Número da linha"
+
+#: src/views/PlacesSidebar.qml:274
+msgid "Modified"
+msgstr "Modificado"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["34be91afda13e4e7852a1f19ca89d9ed7572b68478c63189536ee1b2d36eb05b",
+# "contextual:1d58dbf7e6cac9c448c02cc68907b06785f5d5f4a879de57eec00afdf6c606c4"]]
+#: src/views/editor/EditorView.qml:282
+msgid "Move Left"
+msgstr "Mover para a esquerda"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["da62c64c2f50837921fb93471176a74a26ec5f0efa130881741d532196a5dbd4",
+# "contextual:1395a35acf29189b0cae1e94fd9900dd1071be226dee348da23475b9f368dcf6"]]
+#: src/views/editor/EditorView.qml:295
+msgid "Move Right"
+msgstr "Mover para a direita"
+
+#: src/views/PlacesSidebar.qml:292
+msgid "Name"
+msgstr "Nome"
+
+#: src/views/editor/EditorView.qml:713
+msgid "New"
+msgstr " Novo"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["38f059dd999178e290b8a7b53952a0eb8e6a8f2d531e828973ed633915e3e013",
+# "contextual:7dc381c0e6fa541bae81958fee7d6b9cce9cab9129839bb6f37e29acc921ebb7"]]
+#: src/views/widgets/ShortcutsDialog.qml:75
+msgid "New Document"
+msgstr "Novo Documento"
+
+#: src/views/PlacesSidebar.qml:211
+msgid "Next"
+msgstr "Próximo"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["cfe66157f3596ab62402326059babcfd7fd39f7164e86afc683cfc522384760a",
+# "contextual:d9bd25070ca052564fff75ed1bdce56213f1508d3177923b62156b0ded04d0ae"]]
+#: src/views/RecentView.qml:26
+msgid "No Recent Files"
+msgstr "Nenhum Arquivo Recente"
+
+#: src/main.cpp:39
+msgid "Nota"
+msgstr "Nota"
+
+#: src/views/PlacesSidebar.qml:440 src/views/widgets/ItemMenu.qml:25
+msgid "Open"
+msgstr "Abrir"
+
+#: src/views/editor/EditorView.qml:699
+#: src/views/widgets/ShortcutsDialog.qml:40
+msgid "Open Files"
+msgstr "Abrir arquivos"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["c1c32988b23d532c9fa7920eedc606b3d5d7106a94fe417b60604c7eaa4932ae",
+# "contextual:cfdb1c98a8200d495118f4c00a9da4e0917f06237c78b3e864d890375087a01f"]]
+#: src/views/PlacesSidebar.qml:440
+msgid "Open Folder"
+msgstr "Abrir Pasta"
+
+#: src/views/editor/Editor.qml:124
+msgid "Open Here"
+msgstr "Abrir aqui"
+
+#: src/views/PlacesSidebar.qml:448 src/views/editor/Editor.qml:145
+msgid "Open in New Split"
+msgstr "Abrir em uma nova divisão"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["d5a5f2bf3e5f0ca62a1ebdd7a753a6add543720ad6b2047407b1114a84c5b366",
+# "contextual:d50d870a4226015746ec9199de4e2447bcbee59847b3ed2241800d8c506a7b56"]]
+#: src/views/editor/Editor.qml:134
+msgid "Open in New Tab"
+msgstr "Abrir em nova aba"
+
+#: src/views/widgets/SettingsDialog.qml:42
+msgid "Places Sidebar"
+msgstr "Barra lateral de lugares"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["b72f6464fb69c602d1e50fbdfc8af0a6efacb7cf904140485431b08fc68b2bfe",
+# "contextual:6b22ebfb2bded38be6e57a931f7ebac01b202bdda9e707958d997ee64448843a"]]
+#: src/views/widgets/SettingsDialog.qml:250
+msgid "Presets"
+msgstr "Predefinidos"
+
+#: src/views/PlacesSidebar.qml:196
+msgid "Previous"
+msgstr "Anterior"
+
+#: src/views/editor/EditorView.qml:706
+#: src/views/widgets/ShortcutsDialog.qml:57
+msgid "Recent Files"
+msgstr "Arquivos recentes"
+
+#: src/views/editor/EditorView.qml:747
+msgid "Redo"
+msgstr "Refazer"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["ccf5a3acda8219e10bf0067ca0ebcaa7e6753e3f68a447ca0a29bf6842b0f6fc",
+# "contextual:5b73d85513218821a9e74a461047a01a0f906bf684c2844c976f7b544bca5792"]]
+#: src/views/widgets/SettingsDialog.qml:69
+msgid "Reopen the previously saved files and tab layout when launching Nota."
+msgstr ""
+"Reabrir os arquivos salvos anteriormente e a organização das abas ao iniciar"
+" o Nota."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["c4ff3cce3fdea42e30685790ec8388675bf3bed9a0c2ef1354e85dd3fd709c17",
+# "contextual:7dea00ccbbda585234f0d828fc702e3c586f2065ae96d72ac29a2ed5ecdec381"]]
+#: src/views/widgets/ShortcutsDialog.qml:203
+msgid "Replace"
+msgstr "Substituir"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["dc87292fd76316f62bc5638d7eb1dfac29963792c3608a053c0c4faab82c4d4d",
+# "contextual:6efa8274db84da09b1c6f2b3b709675fab00ca8baadf4f22d4320b44c62ad0df"]]
+#: src/views/widgets/SettingsDialog.qml:68
+msgid "Restore Session"
+msgstr "Restaurar sessão"
+
+#: src/views/editor/EditorView.qml:755
+#: src/views/widgets/ShortcutsDialog.qml:151
+msgid "Save"
+msgstr "Salvar"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["4fa1f152c40839727908db21915be0002a0d9d62953b6aab80697f0ebb4ecb71",
+# "contextual:65834dde38fa30fcc456137652847e152e432595d829e5b2517100cbed6b74a5"]]
+#: src/views/editor/EditorView.qml:763
+#: src/views/widgets/ShortcutsDialog.qml:168
+msgid "Save As"
+msgstr "Salvar como"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["9fa6733698434d07e1f027d3558e6e048c3323bd062dcb81911a06e6b06416f3",
+# "contextual:8b0ffb3dd58b95078be956137d33acfa3aad0c3c4af15d8f09a0b07759080fa5"]]
+#: src/views/widgets/SettingsDialog.qml:327
+msgid "Select Color"
+msgstr "Selecionar Cor"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["2944b31fea00b95a3ec39fcd38e477270c476c8bc43f76e9293573fbcc1ef7d7",
+# "contextual:bebe2ab426cf1848bfa458821c6a446abd005ac265681c68358f4b4fe821c545"]]
+#: src/views/widgets/SettingsDialog.qml:222
+msgid "Select Editor Background"
+msgstr "Selecionar fundo do editor"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["3095623c3ec77cb044a47976712f535a986e56b053913323f82da842de81a54e",
+# "contextual:57aef0d4f5b75d654c9f8cbc26fe98c3756d4841e84a2d3edd6d9e9c02f589f9"]]
+#: src/views/widgets/SettingsDialog.qml:251
+msgid "Select a background color from the palette."
+msgstr "Selecionar uma cor de fundo da paleta"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["4224cf99d8fe8c21b5b74e959d883e4b2f3958aca81078d20ad769339f246c73",
+# "contextual:7487d82a931e1bea6c5d7cb582b9ebea82900b79cac63556153b8bad8581fa4f"]]
+#: src/views/widgets/SettingsDialog.qml:337
+msgid "Select a color scheme for the syntax highlight."
+msgstr "Escolher um esquema de cores para o realce de sintaxe"
+
+#: src/views/editor/EditorView.qml:609
+#: src/views/widgets/ShortcutsDialog.qml:126
+msgid "Settings"
+msgstr "Configurações"
+
+#: src/views/editor/EditorView.qml:602
+#: src/views/widgets/ShortcutsDialog.qml:26
+msgid "Shortcuts"
+msgstr "Atalhos"
+
+#: src/views/PlacesSidebar.qml:246
+msgid "Show Folders First"
+msgstr "Mostrar primeiro as pastas"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["98a8480f4708fc390bae533db09cb6c6061861ddaa83838ec4f04e2e75fac77e",
+# "contextual:9d4e10ea7094528daed7670e52d0e9a1c013fa234e62c6fe2a419c2333469ebd"]]
+#: src/views/widgets/ShortcutsDialog.qml:109
+msgid "Show Shortcuts"
+msgstr "Mostrar Atalhos"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["a29811359c542ed147cf283606535a253dc0962496798c96e95fcc8879478e89",
+# "contextual:03c059d8b911e34a64d203861b45b2ef16f560e3d204036b9570496c6370d08b"]]
+#: src/views/editor/EditorView.qml:722
+msgid "Show Side Bar"
+msgstr "Mostrar Barra Lateral"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["6b4f2b9f171e66f0ca5d4d66f0324b02a44c485e0cf02dc66609727863e4ba7c",
+# "contextual:b5cd160a2ea1028efd381f70f4a96adf43db3f29254d1c8303c4e033927e8fac"]]
+#: src/views/editor/EditorView.qml:496
+msgid "Show Tabs"
+msgstr "Mostrar Abas"
+
+#: src/views/PlacesSidebar.qml:464 src/views/widgets/ItemMenu.qml:35
+msgid "Show in Folder"
+msgstr "Mostrar na pasta"
+
+#: src/views/PlacesSidebar.qml:283
+msgid "Size"
+msgstr "Tamanho"
+
+#: src/views/editor/EditorView.qml:786
+msgid "Split View"
+msgstr "Dividir a exibição"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["127f6b40d04998bb11f02d8f8bfe1e8ab984a3b144b1f5ff6e0f71ff1abb5dde",
+# "contextual:63ac6e57f221f3aaa5f4809175045504e9af83b17e6922e2648ce251c87dfced"]]
+#: src/views/editor/EditorView.qml:330
+msgid "Start Writing"
+msgstr "Começar a Escrever"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["30d2519f32c5046001797ff14d4ad1cf278f1b2c1c44edb1db0ce33dc276cd0e",
+# "contextual:fa9a5f33e5aa5687d3e2e95caee17a3205944238e32930d4ea57d20164eb99c6"]]
+#: src/views/widgets/SettingsDialog.qml:336
+msgid "Syntax Highlight Colors"
+msgstr "Cores de realce de sintaxe"
+
+#: src/views/widgets/SettingsDialog.qml:112
+msgid "Syntax Highlighting"
+msgstr "Realce de sintaxe"
+
+#: src/views/widgets/SettingsDialog.qml:158
+msgid "Tab Space"
+msgstr "Tamanho da tabulação"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["7ee6c5518331b007ce47c408b5881379c21fdbf102e6aa8486f9d23449540f6b",
+# "contextual:7485f80c9784ff18880a2c0a387b9af5251159d0da2583d668d835b589e22e64"]]
+#: src/views/widgets/ShortcutsDialog.qml:237
+msgid "Toggle Document Stats"
+msgstr "Alternar Estatísticas do Documento"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["15edfcc7e0282144ed97cfbbb9cc8644deda25434b67b675bd5aadcd0559b92d",
+# "contextual:78ba4dbf4d911515c80d504436886b91baa68aa6400d2e13ee92e01c52b4b02b"]]
+#: src/views/editor/EditorView.qml:101 src/views/editor/EditorView.qml:378
+msgid "Toggle Side Bar"
+msgstr "Alternar Barra Lateral"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["d5d8df91a3c23c63822aba1bf2ef27c7fe15ca0ca884bac21f8f861b291c571a",
+# "contextual:449374f5f4c50937fd767ab5853dc517db7521930e084c660d6d591d6c7e414f"]]
+#: src/views/widgets/ShortcutsDialog.qml:262
+msgid "Toggle Split View"
+msgstr "Alternar Visão Dividida"
+
+#: src/views/PlacesSidebar.qml:256
+msgid "Type"
+msgstr "Tipo"
+
+#: src/views/editor/EditorView.qml:739
+msgid "Undo"
+msgstr "Desfazer"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["a97588233259ba106fd5c6e5896e22e3ac5043121a05935b65ace92062869dca",
+# "contextual:f6c921c0ac22700b2afb1c386e0f63846276a4d2726fe3d16f188a9ef0e57dff"]]
+#: src/main.qml:135
+msgid "Unsaved Files"
 msgstr "Arquivos não salvos"
 
-#: main.qml:105
-#, kde-format
+#: src/views/PlacesSidebar.qml:203
+msgid "Up"
+msgstr "Para cima"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["b1ec9b05ee13d654ee0cefd8b0ee74e10190c53824d3973fc4d2c551446cae93",
+# "contextual:ff8ec52f07adaf0c72b8db9c9ccda25e168b80aba765c8bd699944bdf78abfe4"]]
+#: src/views/widgets/SettingsDialog.qml:284
+msgid "Use #RRGGBB format."
+msgstr "Usar o formato #RRGGBB"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["1acb4b8fd2aa9e2d243120c2ace8d4d39a97175dac963f9c8373c0b6390f79bc",
+# "contextual:eb9adade1e935399442bf2aff54bf19fce5f0b98463d59d82a57131b315e0ff2"]]
+#: src/views/widgets/ShortcutsDialog.qml:255
+msgid "View"
+msgstr "Visualizar"
+
+#: src/views/widgets/SettingsDialog.qml:99
+msgid "Wrap Text"
+msgstr "Quebra de texto"
+
+#: src/views/widgets/SettingsDialog.qml:100
+msgid "Wrap the text into new lines."
+msgstr "Quebrar o texto em novas linhas."
+
+#: src/main.qml:136
 msgid ""
 "You have unsaved files. You can go back and save them or choose to discard "
 "all changes and exit."
@@ -52,546 +602,273 @@ msgstr ""
 "Você tem arquivos não salvos. Você pode voltar e salvá-los ou escolher "
 "descartar todas as alterações e sair."
 
-#: plugins/ActionBar.qml:39 plugins/Dicto.qml:55 plugins/QMLLive.qml:55
-#, kde-format
-msgid "Run"
-msgstr "Executar"
-
-#: plugins/ActionBar.qml:52 plugins/Dicto.qml:76 plugins/QMLLive.qml:76
-#, kde-format
-msgid "Run & Debug"
-msgstr "Executar e depurar"
-
-#: plugins/ActionBar.qml:59 plugins/Dicto.qml:83 plugins/QMLLive.qml:83
-#, kde-format
-msgid "Run in Terminal"
-msgstr "Executar no terminal"
-
-#: plugins/ActionBar.qml:79 plugins/Dicto.qml:103 plugins/QMLLive.qml:103
-#, kde-format
-msgid "Mobile"
-msgstr "Celular"
-
-#: plugins/ToDos.qml:39
-#, kde-format
-msgid "New ToDo... Argh!"
-msgstr "Nova tarefa... Argh!"
-
-#: views/editor/Editor.qml:112
-#, kde-format
-msgid "Open Here"
-msgstr "Abrir aqui"
-
-#: views/editor/Editor.qml:122
-#, kde-format
-msgid "Open in new tab"
-msgstr "Abrir em uma nova aba"
-
-#: views/editor/Editor.qml:133
-#, kde-format
-msgid "Open in New Split"
-msgstr "Abrir em uma nova divisão"
-
-#: views/editor/Editor.qml:145
-#, kde-format
-msgid "Cancel"
-msgstr "Cancelar"
-
-#: views/editor/EditorView.qml:33
-#, kde-format
-msgid "Open Files"
-msgstr "Abrir arquivos"
-
-#: views/editor/EditorView.qml:46
-#, kde-format
-msgid "Recent Files"
-msgstr "Arquivos recentes"
-
-#: views/editor/EditorView.qml:59
-#, kde-format
-msgid "New"
-msgstr " Novo"
-
-#: views/editor/EditorView.qml:88
-#, kde-format
-msgid "Create a New Document"
-msgstr "Cria um novo documento"
-
-#: views/editor/EditorView.qml:89
-#, kde-format
-msgid "You can create or open a new document."
-msgstr "Você pode criar ou abrir um novo documento."
-
-#: views/editor/EditorView.qml:124
-#, kde-format
-msgid "Toggle side bar"
-msgstr "Alternar barra lateral"
-
-#: views/editor/EditorView.qml:173
-#, kde-format
-msgid "Focus"
-msgstr "Foco"
-
-#: views/editor/EditorView.qml:181 views/widgets/SettingsDialog.qml:172
-#: views/widgets/ShortcutsDialog.qml:86
-#, kde-format
-msgid "Terminal"
-msgstr "Terminal"
-
-#: views/editor/EditorView.qml:192
-#, kde-format
-msgid "Split View"
-msgstr "Dividir a exibição"
-
-#: views/editor/EditorView.qml:213 views/widgets/ShortcutsDialog.qml:10
-#, kde-format
-msgid "Shortcuts"
-msgstr "Atalhos"
-
-#: views/editor/EditorView.qml:224
-#, kde-format
-msgid "Settings"
-msgstr "Configurações"
-
-#: views/editor/EditorView.qml:235 views/widgets/PluginsDialog.qml:10
-#, kde-format
-msgid "Plugins"
-msgstr "Plugins"
-
-#: views/editor/EditorView.qml:246
-#, kde-format
-msgid "About"
-msgstr "Sobre"
-
-#: views/editor/EditorView.qml:295 views/PlacesSidebar.qml:148
-#, kde-format
-msgid "Name"
-msgstr "Nome"
-
-#: views/editor/EditorView.qml:301 views/PlacesSidebar.qml:121
-#, kde-format
-msgid "Date"
-msgstr "Data"
-
-#: views/editor/EditorView.qml:307 views/PlacesSidebar.qml:130
-#, kde-format
-msgid "Modified"
-msgstr "Modificado"
-
-#: views/editor/EditorView.qml:313 views/PlacesSidebar.qml:139
-#, kde-format
-msgid "Size"
-msgstr "Tamanho"
-
-#: views/editor/EditorView.qml:319 views/PlacesSidebar.qml:112
-#, kde-format
-msgid "Type"
-msgstr "Tipo"
-
-#: views/editor/EditorView.qml:331 views/editor/EditorView.qml:492
-#, kde-format
-msgid "Go to Line"
-msgstr "Ir para a linha"
-
-#: views/editor/EditorView.qml:333
-#, kde-format
-msgid "Line number"
-msgstr "Número da linha"
-
-#. i18n("Delete File?")
-#. i18n("Accept")
-#. rejectButton.text: i18n("Cancel")
-#: views/editor/EditorView.qml:347 views/widgets/ItemMenu.qml:127
-#, kde-format
-msgid ""
-"Are sure you want to delete \n"
-"%1"
-msgstr ""
-"Deseja realmente excluir \n"
-"%1"
-
-#: views/editor/EditorView.qml:375
-#, kde-format
-msgid "Undo"
-msgstr "Desfazer"
-
-#: views/editor/EditorView.qml:383
-#, kde-format
-msgid "Redo"
-msgstr "Refazer"
-
-#: views/editor/EditorView.qml:391
-#, kde-format
-msgid "Save"
-msgstr "Salvar"
-
-#: views/editor/EditorView.qml:400 views/widgets/ItemMenu.qml:72
-#, kde-format
-msgid "Save as"
-msgstr "Salvar como"
-
-#: views/editor/EditorView.qml:410
-#, kde-format
-msgid "Find and Replace"
-msgstr "Localizar e substituir"
-
-#: views/editor/EditorView.qml:429
-#, kde-format
-msgid "Line/Word Counter"
-msgstr "Contador de linha/palavra"
-
-#: views/editor/EditorView.qml:449
-#, kde-format
-msgid "UnFav it"
-msgstr "Desfavoritar"
-
-#: views/editor/EditorView.qml:464 views/widgets/ItemMenu.qml:90
-#, kde-format
-msgid "Info"
-msgstr "Informações"
-
-#: views/editor/EditorView.qml:477 views/RecentView.qml:135
-#, kde-format
-msgid "Share"
-msgstr "Compartilhar"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["8151e245e2b65024638f2080b46b58bc41e11227e5f6712ef9a82798ccb74cf5",
+# "contextual:dba9a8ddc5ffb5497e380b39cc7f5d6453339065a40d5b7e837e65491bb663cb"]]
+#: src/views/editor/EditorView.qml:690
+msgid "e.g. 42"
+msgstr "ex.: 42"
 
-#: views/editor/EditorView.qml:505 views/widgets/ItemMenu.qml:80
-#, kde-format
-msgid "Show in Folder"
-msgstr "Mostrar na pasta"
-
-#: views/editor/EditorView.qml:515
-#, kde-format
-msgid "Delete File"
-msgstr "Excluir arquivo"
-
-#: views/PlacesSidebar.qml:63
-#, kde-format
-msgid "Previous"
-msgstr "Anterior"
-
-#: views/PlacesSidebar.qml:70
-#, kde-format
-msgid "Up"
-msgstr "Para cima"
-
-#: views/PlacesSidebar.qml:78
-#, kde-format
-msgid "Next"
-msgstr "Próximo"
-
-#: views/PlacesSidebar.qml:102
-#, kde-format
-msgid "Show Folders First"
-msgstr "Mostrar primeiro as pastas"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["af48b569bcfd3822bc8faf76f2375d30b38b5f01908dba26f8726af1e25d0adb",
+# "contextual:6055dc6461cd4f877a338e3ad613685aebc43cce3a4d8f8b40a5bc42f78f1bba"]]
+#: src/main.cpp:43
+msgid "© %1 Made by Nitrux | Built with MauiKit"
+msgstr "© %1 Criado pela Nitrux | Construído com o MauiKit"
 
-#: views/PlacesSidebar.qml:160
 #, kde-format
-msgid "Group"
-msgstr "Grupo"
+#~ msgctxt "NAME OF TRANSLATORS"
+#~ msgid "Your names"
+#~ msgstr "Luiz Fernando Ranghetti"
 
-#: views/RecentView.qml:21
 #, kde-format
-msgid "No Recent Files!"
-msgstr "Nenhum arquivo recente!"
+#~ msgctxt "EMAIL OF TRANSLATORS"
+#~ msgid "Your emails"
+#~ msgstr "elchevive@opensuse.org"
 
-#: views/RecentView.qml:22
 #, kde-format
-msgid "Here you will see your recently opened files"
-msgstr "Aqui você verá seus arquivos recentemente abertos"
+#~ msgid "Unsaved files"
+#~ msgstr "Arquivos não salvos"
 
-#: views/RecentView.qml:121
 #, kde-format
-msgid "Open"
-msgstr "Abrir"
+#~ msgid "Run"
+#~ msgstr "Executar"
 
-#: views/RecentView.qml:142
 #, kde-format
-msgid "Export"
-msgstr "Exportar"
+#~ msgid "Run & Debug"
+#~ msgstr "Executar e depurar"
 
-#: views/widgets/DocsBrowser.qml:67
 #, kde-format
-msgid "Filter..."
-msgstr "Filtro..."
+#~ msgid "Run in Terminal"
+#~ msgstr "Executar no terminal"
 
-#: views/widgets/ItemMenu.qml:57 views/widgets/ShortcutsDialog.qml:191
 #, kde-format
-msgid "Select"
-msgstr "Selecionar"
+#~ msgid "Mobile"
+#~ msgstr "Celular"
 
-#: views/widgets/ItemMenu.qml:102
 #, kde-format
-msgid "Copy"
-msgstr "Copiar"
+#~ msgid "New ToDo... Argh!"
+#~ msgstr "Nova tarefa... Argh!"
 
-#: views/widgets/ItemMenu.qml:112
 #, kde-format
-msgid "Remove"
-msgstr "Remover"
+#~ msgid "Open in new tab"
+#~ msgstr "Abrir em uma nova aba"
 
-#: views/widgets/ItemMenu.qml:124
 #, kde-format
-msgid "Delete File?"
-msgstr "Excluir arquivo?"
+#~ msgid "Create a New Document"
+#~ msgstr "Cria um novo documento"
 
-#: views/widgets/PluginsDialog.qml:14
 #, kde-format
-msgid "Default Plugins"
-msgstr "Plugins padrão"
+#~ msgid "You can create or open a new document."
+#~ msgstr "Você pode criar ou abrir um novo documento."
 
-#: views/widgets/PluginsDialog.qml:15
 #, kde-format
-msgid "Activate or remove the default plugins"
-msgstr "Ativar ou remover os plugins padrão"
+#~ msgid "Toggle side bar"
+#~ msgstr "Alternar barra lateral"
 
-#: views/widgets/PluginsDialog.qml:23
 #, kde-format
-msgid "QML Scene"
-msgstr "Cena QML"
+#~ msgid "Focus"
+#~ msgstr "Foco"
 
-#: views/widgets/PluginsDialog.qml:24
 #, kde-format
-msgid "Load the current file in a QML scene."
-msgstr "Carregar o arquivo atual em uma cena QML."
+#~ msgid "Terminal"
+#~ msgstr "Terminal"
 
-#: views/widgets/PluginsDialog.qml:53
 #, kde-format
-msgid "ToDo"
-msgstr "Tarefa"
+#~ msgid "Plugins"
+#~ msgstr "Plugins"
 
-#: views/widgets/PluginsDialog.qml:54
 #, kde-format
-msgid "List of to-do tasks."
-msgstr "Lista de tarefas."
+#~ msgid ""
+#~ "Are sure you want to delete \n"
+#~ "%1"
+#~ msgstr ""
+#~ "Deseja realmente excluir \n"
+#~ "%1"
 
-#: views/widgets/PluginsDialog.qml:82 views/widgets/PluginsDialog.qml:104
 #, kde-format
-msgid "Builder"
-msgstr "Construtor"
+#~ msgid "Save as"
+#~ msgstr "Salvar como"
 
-#: views/widgets/PluginsDialog.qml:83 views/widgets/PluginsDialog.qml:105
 #, kde-format
-msgid "Configure a project to build and run."
-msgstr "Configurar um projeto para compilar e executar."
+#~ msgid "Line/Word Counter"
+#~ msgstr "Contador de linha/palavra"
 
-#: views/widgets/PluginsDialog.qml:88
 #, kde-format
-msgid "HTML Previewer"
-msgstr "Visualizador HTML"
+#~ msgid "UnFav it"
+#~ msgstr "Desfavoritar"
 
-#: views/widgets/PluginsDialog.qml:89
 #, kde-format
-msgid "Preview HTML code live."
-msgstr "Visualize código HTML ao vivo."
+#~ msgid "Info"
+#~ msgstr "Informações"
 
-#: views/widgets/PluginsDialog.qml:95
 #, kde-format
-msgid "Load Plugins"
-msgstr "Carregar plugins"
+#~ msgid "Share"
+#~ msgstr "Compartilhar"
 
-#: views/widgets/PluginsDialog.qml:96
 #, kde-format
-msgid "Activate or remove the third party plugins"
-msgstr "Ativar ou remover os plugins de terceiros"
+#~ msgid "Delete File"
+#~ msgstr "Excluir arquivo"
 
-#: views/widgets/SettingsDialog.qml:18 views/widgets/SettingsDialog.qml:146
 #, kde-format
-msgid "Font"
-msgstr "Fonte"
+#~ msgid "No Recent Files!"
+#~ msgstr "Nenhum arquivo recente!"
 
-#: views/widgets/SettingsDialog.qml:37
 #, kde-format
-msgid "General"
-msgstr "Geral"
+#~ msgid "Export"
+#~ msgstr "Exportar"
 
-#: views/widgets/SettingsDialog.qml:42
 #, kde-format
-msgid "Places Sidebar"
-msgstr "Barra lateral de lugares"
+#~ msgid "Select"
+#~ msgstr "Selecionar"
 
-#: views/widgets/SettingsDialog.qml:43
 #, kde-format
-msgid "Browse your file system from the sidebar."
-msgstr "Navegue em seu sistema de arquivos a partir da barra lateral."
+#~ msgid "Copy"
+#~ msgstr "Copiar"
 
-#: views/widgets/SettingsDialog.qml:55
 #, kde-format
-msgid "Auto Save"
-msgstr "Salvamento automático"
+#~ msgid "Remove"
+#~ msgstr "Remover"
 
-#: views/widgets/SettingsDialog.qml:56
 #, kde-format
-msgid "Auto saves your file every few seconds."
-msgstr "Salva automaticamente seu arquivo a cada poucos segundos."
+#~ msgid "Delete File?"
+#~ msgstr "Excluir arquivo?"
 
-#: views/widgets/SettingsDialog.qml:69
 #, kde-format
-msgid "Editor"
-msgstr "Editor"
+#~ msgid "Default Plugins"
+#~ msgstr "Plugins padrão"
 
-#: views/widgets/SettingsDialog.qml:74
 #, kde-format
-msgid "Line Numbers"
-msgstr "Número de linhas"
+#~ msgid "Activate or remove the default plugins"
+#~ msgstr "Ativar ou remover os plugins padrão"
 
-#: views/widgets/SettingsDialog.qml:75
 #, kde-format
-msgid "Display the line numbers on the left side."
-msgstr "Mostrar os números de linha no lado esquerdo."
+#~ msgid "QML Scene"
+#~ msgstr "Cena QML"
 
-#: views/widgets/SettingsDialog.qml:87
 #, kde-format
-msgid "Wrap Text"
-msgstr "Quebra de texto"
+#~ msgid "Load the current file in a QML scene."
+#~ msgstr "Carregar o arquivo atual em uma cena QML."
 
-#: views/widgets/SettingsDialog.qml:88
 #, kde-format
-msgid "Wrap the text into new lines."
-msgstr "Quebrar o texto em novas linhas."
+#~ msgid "ToDo"
+#~ msgstr "Tarefa"
 
-#: views/widgets/SettingsDialog.qml:100
 #, kde-format
-msgid "Syntax Highlighting Languages"
-msgstr "Linguagens do realce de sintaxe"
+#~ msgid "List of to-do tasks."
+#~ msgstr "Lista de tarefas."
 
-#: views/widgets/SettingsDialog.qml:101
 #, kde-format
-msgid "Display available languages."
-msgstr "Mostrar linguagens disponíveis."
+#~ msgid "Builder"
+#~ msgstr "Construtor"
 
-#: views/widgets/SettingsDialog.qml:113
 #, kde-format
-msgid "Syntax Highlighting"
-msgstr "Realce de sintaxe"
+#~ msgid "Configure a project to build and run."
+#~ msgstr "Configurar um projeto para compilar e executar."
 
-#: views/widgets/SettingsDialog.qml:114
 #, kde-format
-msgid "Enable syntax highlighting for supported languages."
-msgstr "Habilitar o realce de sintaxe para as linguagens suportados."
+#~ msgid "HTML Previewer"
+#~ msgstr "Visualizador HTML"
 
-#: views/widgets/SettingsDialog.qml:126
 #, kde-format
-msgid "Colors"
-msgstr "Cores"
+#~ msgid "Preview HTML code live."
+#~ msgstr "Visualize código HTML ao vivo."
 
-#: views/widgets/SettingsDialog.qml:127
 #, kde-format
-msgid ""
-"Configure the color scheme of the syntax highlighting. This configuration is "
-"not applied for rich text formats."
-msgstr ""
-"Configure o esquema de cores do realce de sintaxe. Esta configuração não é "
-"aplicada para os formatos de texto formatados."
+#~ msgid "Load Plugins"
+#~ msgstr "Carregar plugins"
 
-#: views/widgets/SettingsDialog.qml:141
 #, kde-format
-msgid "Display"
-msgstr "Tela"
+#~ msgid "Activate or remove the third party plugins"
+#~ msgstr "Ativar ou remover os plugins de terceiros"
 
-#: views/widgets/SettingsDialog.qml:147
 #, kde-format
-msgid "Font family and size."
-msgstr "Família e tamanho da fonte."
+#~ msgid "Syntax Highlighting Languages"
+#~ msgstr "Linguagens do realce de sintaxe"
 
-#: views/widgets/SettingsDialog.qml:159
 #, kde-format
-msgid "Tab Space"
-msgstr "Tamanho da tabulação"
+#~ msgid "Display available languages."
+#~ msgstr "Mostrar linguagens disponíveis."
 
-#: views/widgets/SettingsDialog.qml:173
 #, kde-format
-msgid "Embedded terminal options."
-msgstr "Opções de terminal embutido."
+#~ msgid "Colors"
+#~ msgstr "Cores"
 
-#: views/widgets/SettingsDialog.qml:178
 #, kde-format
-msgid "Sync Terminal"
-msgstr "Sincronizar terminal"
+#~ msgid ""
+#~ "Configure the color scheme of the syntax highlighting. This configuration is"
+#~ " not applied for rich text formats."
+#~ msgstr ""
+#~ "Configure o esquema de cores do realce de sintaxe. Esta configuração não é "
+#~ "aplicada para os formatos de texto formatados."
 
-#: views/widgets/SettingsDialog.qml:179
 #, kde-format
-msgid "Sync the terminal to the browser current working directory."
-msgstr "Sincronizar o terminal com a pasta de trabalho atual do navegador."
+#~ msgid "Embedded terminal options."
+#~ msgstr "Opções de terminal embutido."
 
-#: views/widgets/SettingsDialog.qml:191
 #, kde-format
-msgid "Adaptive Color Scheme"
-msgstr "Esquema de cores adaptativo"
+#~ msgid "Sync Terminal"
+#~ msgstr "Sincronizar terminal"
 
-#: views/widgets/SettingsDialog.qml:192
 #, kde-format
-msgid "Colors based on the current style."
-msgstr "Cores baseadas no estilo atual."
+#~ msgid "Sync the terminal to the browser current working directory."
+#~ msgstr "Sincronizar o terminal com a pasta de trabalho atual do navegador."
 
-#: views/widgets/SettingsDialog.qml:203
 #, kde-format
-msgid "Color Scheme"
-msgstr "Esquema de cores"
+#~ msgid "Adaptive Color Scheme"
+#~ msgstr "Esquema de cores adaptativo"
 
-#: views/widgets/SettingsDialog.qml:204
 #, kde-format
-msgid "Change the color scheme of the terminal."
-msgstr "Alterar o esquema de cores do terminal."
+#~ msgid "Colors based on the current style."
+#~ msgstr "Cores baseadas no estilo atual."
 
-#: views/widgets/ShortcutsDialog.qml:21
 #, kde-format
-msgid "Navigation"
-msgstr "Navegação"
+#~ msgid "Change the color scheme of the terminal."
+#~ msgstr "Alterar o esquema de cores do terminal."
 
-#: views/widgets/ShortcutsDialog.qml:22
 #, kde-format
-msgid "Browser navigation."
-msgstr "Navegação."
+#~ msgid "Navigation"
+#~ msgstr "Navegação"
 
-#: views/widgets/ShortcutsDialog.qml:26
 #, kde-format
-msgid "New Tab"
-msgstr "Nova aba"
+#~ msgid "Browser navigation."
+#~ msgstr "Navegação."
 
-#: views/widgets/ShortcutsDialog.qml:46
 #, kde-format
-msgid "Close Tab"
-msgstr "Fechar aba"
+#~ msgid "New Tab"
+#~ msgstr "Nova aba"
 
-#: views/widgets/ShortcutsDialog.qml:66
 #, kde-format
-msgid "Path Edit"
-msgstr "Editar caminho"
+#~ msgid "Path Edit"
+#~ msgstr "Editar caminho"
 
-#: views/widgets/ShortcutsDialog.qml:101
 #, kde-format
-msgid "Split"
-msgstr "Dividir"
+#~ msgid "Split"
+#~ msgstr "Dividir"
 
-#: views/widgets/ShortcutsDialog.qml:116
 #, kde-format
-msgid "New File"
-msgstr "Novo arquivo"
+#~ msgid "New File"
+#~ msgstr "Novo arquivo"
 
-#: views/widgets/ShortcutsDialog.qml:136
 #, kde-format
-msgid "Preview"
-msgstr "Visualização"
+#~ msgid "Preview"
+#~ msgstr "Visualização"
 
-#: views/widgets/ShortcutsDialog.qml:151
 #, kde-format
-msgid "Find Tab"
-msgstr "Localizar aba"
+#~ msgid "Find Tab"
+#~ msgstr "Localizar aba"
 
-#: views/widgets/ShortcutsDialog.qml:171
 #, kde-format
-msgid "Select all"
-msgstr "Selecionar tudo"
+#~ msgid "Select all"
+#~ msgstr "Selecionar tudo"
 
 #~ msgid "Open Recent Files"
 #~ msgstr "Abrir arquivos recentes"
 
 #~ msgid "Places"
 #~ msgstr "Locais"
-
-#~ msgid "Nota"
-#~ msgstr "Nota"
 
 #~ msgid "© 2019-2023 Maui Development Team"
 #~ msgstr "© 2019-2023 Equipe de desenvolvimento do Maui"
@@ -734,9 +1011,9 @@ msgstr "Selecionar tudo"
 #~ msgstr "Grade"
 
 #~ msgid ""
-#~ "You can create a new document by clicking the New File button, or here."
-#~ "<br>Alternative you can open existing files from the left places sidebar "
-#~ "or by clicking the Open button"
+#~ "You can create a new document by clicking the New File button, or "
+#~ "here.<br>Alternative you can open existing files from the left places "
+#~ "sidebar or by clicking the Open button"
 #~ msgstr ""
 #~ "Você pode criar um novo documento clicando no botão de novo arquivo ou "
 #~ "aqui.<br>Alternativamente você pode abrir arquivos existentes da barra "
@@ -748,7 +1025,6 @@ msgstr "Selecionar tudo"
 #~ msgid "Whole Words Only"
 #~ msgstr "Somente palavras inteiras"
 
-#~| msgid "Replace"
 #~ msgid "Replace All"
 #~ msgstr "Substituir tudo"
 

@@ -1,0 +1,425 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the maui-nota package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: maui-nota\n"
+"Report-Msgid-Bugs-To: https://github.com/Nitrux/maui-nota/issues\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/views/editor/Editor.qml:174
+msgid "%1 lines / %2 words"
+msgstr ""
+
+#: src/views/editor/EditorView.qml:616
+msgid "About"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:227
+msgid "Apply"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:55
+msgid "Auto Save"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:56
+msgid "Auto saves your file every few seconds."
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:43
+msgid "Browse your file system from the sidebar."
+msgstr ""
+
+#: src/main.cpp:41
+msgid "Browse, create and edit text files."
+msgstr ""
+
+#: src/views/editor/Editor.qml:157
+msgid "Cancel"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:230
+msgid "Choose one of the presets or type a hex color."
+msgstr ""
+
+#: src/views/RecentView.qml:89
+msgid "Clear All"
+msgstr ""
+
+#: src/views/widgets/ShortcutsDialog.qml:278
+msgid "Close Recent Files View"
+msgstr ""
+
+#: src/views/widgets/ShortcutsDialog.qml:92
+msgid "Close Tab"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:125
+#: src/views/widgets/SettingsDialog.qml:175
+msgid "Color Scheme"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:126
+msgid "Configure the color scheme of the editor."
+msgstr ""
+
+#: src/views/PlacesSidebar.qml:472
+msgid "Copy Location"
+msgstr ""
+
+#: src/views/editor/EditorView.qml:331
+msgid "Create or open a text file."
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:309
+msgid "Current: %1"
+msgstr ""
+
+#: src/views/PlacesSidebar.qml:265
+msgid "Date"
+msgstr ""
+
+#: src/main.cpp:46 src/main.cpp:47 src/main.cpp:48
+msgid "Developer"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:140
+msgid "Display"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:87
+msgid "Display the line numbers on the left side."
+msgstr ""
+
+#: src/views/widgets/ShortcutsDialog.qml:144
+msgid "Document"
+msgstr ""
+
+#: src/views/editor/EditorView.qml:796
+msgid "Document Stats"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:82
+msgid "Editor"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:308
+msgid "Editor Background"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:113
+msgid "Enable syntax highlighting for supported languages."
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:292
+msgid "Enter a color in #RRGGBB format."
+msgstr ""
+
+#: src/views/editor/EditorView.qml:669
+msgid "Enter a line number from 1 to %1."
+msgstr ""
+
+#: src/views/widgets/DocsBrowser.qml:61
+msgid "Filter..."
+msgstr ""
+
+#: src/views/widgets/ShortcutsDialog.qml:186
+msgid "Find"
+msgstr ""
+
+#: src/views/editor/EditorView.qml:771
+msgid "Find and Replace"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:18
+#: src/views/widgets/SettingsDialog.qml:145
+msgid "Font"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:146
+msgid "Font family and size."
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:38
+#: src/views/widgets/ShortcutsDialog.qml:33
+msgid "General"
+msgstr ""
+
+#: src/views/editor/EditorView.qml:686
+msgid "Go"
+msgstr ""
+
+#: src/views/editor/EditorView.qml:658 src/views/editor/EditorView.qml:779
+#: src/views/widgets/ShortcutsDialog.qml:220
+msgid "Go to Line"
+msgstr ""
+
+#: src/views/PlacesSidebar.qml:304
+msgid "Group"
+msgstr ""
+
+#: src/views/RecentView.qml:27
+msgid "Here you will see your recently opened files"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:283
+msgid "Hex"
+msgstr ""
+
+#: src/views/PlacesSidebar.qml:235
+msgid "Hidden Files"
+msgstr ""
+
+#: src/views/editor/EditorView.qml:722
+msgid "Hide Side Bar"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:86
+msgid "Line Numbers"
+msgstr ""
+
+#: src/views/editor/EditorView.qml:663
+msgid "Line number"
+msgstr ""
+
+#: src/views/PlacesSidebar.qml:274
+msgid "Modified"
+msgstr ""
+
+#: src/views/editor/EditorView.qml:282
+msgid "Move Left"
+msgstr ""
+
+#: src/views/editor/EditorView.qml:295
+msgid "Move Right"
+msgstr ""
+
+#: src/views/PlacesSidebar.qml:292
+msgid "Name"
+msgstr ""
+
+#: src/views/editor/EditorView.qml:713
+msgid "New"
+msgstr ""
+
+#: src/views/widgets/ShortcutsDialog.qml:75
+msgid "New Document"
+msgstr ""
+
+#: src/views/PlacesSidebar.qml:211
+msgid "Next"
+msgstr ""
+
+#: src/views/RecentView.qml:26
+msgid "No Recent Files"
+msgstr ""
+
+#: src/main.cpp:39
+msgid "Nota"
+msgstr ""
+
+#: src/views/PlacesSidebar.qml:440 src/views/widgets/ItemMenu.qml:25
+msgid "Open"
+msgstr ""
+
+#: src/views/editor/EditorView.qml:699
+#: src/views/widgets/ShortcutsDialog.qml:40
+msgid "Open Files"
+msgstr ""
+
+#: src/views/PlacesSidebar.qml:440
+msgid "Open Folder"
+msgstr ""
+
+#: src/views/editor/Editor.qml:124
+msgid "Open Here"
+msgstr ""
+
+#: src/views/PlacesSidebar.qml:448 src/views/editor/Editor.qml:145
+msgid "Open in New Split"
+msgstr ""
+
+#: src/views/editor/Editor.qml:134
+msgid "Open in New Tab"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:42
+msgid "Places Sidebar"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:250
+msgid "Presets"
+msgstr ""
+
+#: src/views/PlacesSidebar.qml:196
+msgid "Previous"
+msgstr ""
+
+#: src/views/editor/EditorView.qml:706
+#: src/views/widgets/ShortcutsDialog.qml:57
+msgid "Recent Files"
+msgstr ""
+
+#: src/views/editor/EditorView.qml:747
+msgid "Redo"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:69
+msgid "Reopen the previously saved files and tab layout when launching Nota."
+msgstr ""
+
+#: src/views/widgets/ShortcutsDialog.qml:203
+msgid "Replace"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:68
+msgid "Restore Session"
+msgstr ""
+
+#: src/views/editor/EditorView.qml:755
+#: src/views/widgets/ShortcutsDialog.qml:151
+msgid "Save"
+msgstr ""
+
+#: src/views/editor/EditorView.qml:763
+#: src/views/widgets/ShortcutsDialog.qml:168
+msgid "Save As"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:327
+msgid "Select Color"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:222
+msgid "Select Editor Background"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:251
+msgid "Select a background color from the palette."
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:337
+msgid "Select a color scheme for the syntax highlight."
+msgstr ""
+
+#: src/views/editor/EditorView.qml:609
+#: src/views/widgets/ShortcutsDialog.qml:126
+msgid "Settings"
+msgstr ""
+
+#: src/views/editor/EditorView.qml:602
+#: src/views/widgets/ShortcutsDialog.qml:26
+msgid "Shortcuts"
+msgstr ""
+
+#: src/views/PlacesSidebar.qml:246
+msgid "Show Folders First"
+msgstr ""
+
+#: src/views/widgets/ShortcutsDialog.qml:109
+msgid "Show Shortcuts"
+msgstr ""
+
+#: src/views/editor/EditorView.qml:722
+msgid "Show Side Bar"
+msgstr ""
+
+#: src/views/editor/EditorView.qml:496
+msgid "Show Tabs"
+msgstr ""
+
+#: src/views/PlacesSidebar.qml:464 src/views/widgets/ItemMenu.qml:35
+msgid "Show in Folder"
+msgstr ""
+
+#: src/views/PlacesSidebar.qml:283
+msgid "Size"
+msgstr ""
+
+#: src/views/editor/EditorView.qml:786
+msgid "Split View"
+msgstr ""
+
+#: src/views/editor/EditorView.qml:330
+msgid "Start Writing"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:336
+msgid "Syntax Highlight Colors"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:112
+msgid "Syntax Highlighting"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:158
+msgid "Tab Space"
+msgstr ""
+
+#: src/views/widgets/ShortcutsDialog.qml:237
+msgid "Toggle Document Stats"
+msgstr ""
+
+#: src/views/editor/EditorView.qml:101 src/views/editor/EditorView.qml:378
+msgid "Toggle Side Bar"
+msgstr ""
+
+#: src/views/widgets/ShortcutsDialog.qml:262
+msgid "Toggle Split View"
+msgstr ""
+
+#: src/views/PlacesSidebar.qml:256
+msgid "Type"
+msgstr ""
+
+#: src/views/editor/EditorView.qml:739
+msgid "Undo"
+msgstr ""
+
+#: src/main.qml:135
+msgid "Unsaved Files"
+msgstr ""
+
+#: src/views/PlacesSidebar.qml:203
+msgid "Up"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:284
+msgid "Use #RRGGBB format."
+msgstr ""
+
+#: src/views/widgets/ShortcutsDialog.qml:255
+msgid "View"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:99
+msgid "Wrap Text"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:100
+msgid "Wrap the text into new lines."
+msgstr ""
+
+#: src/main.qml:136
+msgid ""
+"You have unsaved files. You can go back and save them or choose to discard "
+"all changes and exit."
+msgstr ""
+
+#: src/views/editor/EditorView.qml:690
+msgid "e.g. 42"
+msgstr ""
+
+#: src/main.cpp:43
+msgid "© %1 Made by Nitrux | Built with MauiKit"
+msgstr ""
