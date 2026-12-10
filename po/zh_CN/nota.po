@@ -21,11 +21,11 @@ msgstr ""
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["7646bb9856e11dd3480a6de86a7537beb68debcf84f3eb6dcdd2d3d70313ac83",
-# "contextual:112ef1f4e65503d37edbf41192fd15608f6e7221cdf8806d63192c32a169d5c4"]]
+# [["63088d030a317e673092957aaa8ca1cceacbdbec2146af84139423c9d568b1c7",
+# "contextual:f81bf3cba1020c46d62a91fafe6c76c91498820c4a75bbb758e63d6028975c20"]]
 #: src/views/editor/Editor.qml:174
 msgid "%1 lines / %2 words"
-msgstr "%1 行 / %2 个单词"
+msgstr "“%1行 / %2个单词”"
 
 #: src/views/editor/EditorView.qml:616
 msgid "About"
@@ -34,7 +34,7 @@ msgstr "关于"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["63c73c4730f4473ea2beef0ad57a558a421b2505fd141f0c21ff6c8116a457a4",
-# "contextual:e196a251770a5ca8c8cc15002cd6735ef36677f6de4bff412fa360b0dc43d881"]]
+# "contextual:429a1465c9fd3fc051affa52e688ce6ed894217eb51b7aa2e6c7d259d84be9c4"]]
 #: src/views/widgets/SettingsDialog.qml:227
 msgid "Apply"
 msgstr "应用"
@@ -45,19 +45,19 @@ msgstr "自动保存"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["29f2052f944f261497747be02516fd704092c02aa0e4a7549650403cc0bfbdd1",
-# "contextual:e6f3fbb4bf930ca25a003753aa75c4746a4dd5551e7e467edaa65bc5478661cc"]]
+# [["cd2570b588901752263cc2001698101b0fe1772496c2fd06dcab38f940a7b4a1",
+# "contextual:0baf4c4d7219d4fcba73789440f9cc296505ea2ee4ae75c9093adfd403ebb066"]]
 #: src/views/widgets/SettingsDialog.qml:56
 msgid "Auto saves your file every few seconds."
-msgstr "文件会每隔几秒钟自动保存。"
+msgstr "文件会每隔几秒钟自动保存一次。"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["db3d89eb3482ef2f0407c0cf9800222e98b269cc4216674dc42b6b6198a383b9",
-# "contextual:3d7ee998642a990e71ba2663c20ac145be9532098f31f09dd9d4232eff63d2db"]]
+# [["239ae65ce2a5cdb4e38707bb5c650bf0b51a8983e050eff80fd3c69fea3ca417",
+# "contextual:0c1a2e906567639d25ca3535d63e0158b398a028735f2e6339fadfe46515351d"]]
 #: src/views/widgets/SettingsDialog.qml:43
 msgid "Browse your file system from the sidebar."
-msgstr "可以从侧边栏浏览文件系统。"
+msgstr "从侧边栏浏览您的文件系统。"
 
 #: src/main.cpp:41
 msgid "Browse, create and edit text files."
@@ -69,27 +69,27 @@ msgstr "取消"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["4d9939139c4e74dda87edf79f8b8166de2d0a7e675f373a9f9ebd61ab67a7ab5",
-# "contextual:20846514b4c524964ece7568508bdac71660b2f8a89cd077e1dc36481e09318b"]]
+# [["5c2a474af68292da564fbd839c2572ecf4e9a45dd893bda7537ef41fa9eaefe3",
+# "contextual:e7bb57f6599b90808320a473081cc57326e877c2ddd47cf80f9c9780faac1307"]]
 #: src/views/widgets/SettingsDialog.qml:230
 msgid "Choose one of the presets or type a hex color."
-msgstr "请选择预设方案或输入十六进制颜色。"
+msgstr "请选择其中一个预设值，或者输入十六进制颜色。"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["3c507e43ef88579e9084fc7bb918c5e4c1ef3b368a904963a12c61d6adcab7e5",
-# "contextual:b79f428c45687648d9f03195468fc23298f147b6e606c511b18129c6de8cb257"]]
+# [["55f1033fab69984267136ea40166c5b9c59286af0d1de3ca8e98300816fd2337",
+# "contextual:3384b6825e3806a267213355901dacafc0c283ba26391f17fe5935a040937548"]]
 #: src/views/RecentView.qml:89
 msgid "Clear All"
-msgstr "清除所有"
+msgstr "清除全部"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["7fd9e2c9a1c856c1b62d807fb5d7f5ba364cda296b5e18b36f305f07cf07fb62",
-# "contextual:14bf133fce4b99cbfdad2c38652d866c62ce0467e998e307f56cd6cc5eb1d9e6"]]
+# [["7097d44cd7956911af7e9db28bcd8e0c99db1c070d49ed37a813d15850228198",
+# "contextual:9a73806c499a56b6da1f582b704cf2ae326b886ff0a359dd5bbdc64d0c3cc265"]]
 #: src/views/widgets/ShortcutsDialog.qml:278
 msgid "Close Recent Files View"
-msgstr "关闭最近打开的文件视图"
+msgstr "关闭最近文件视图"
 
 #: src/views/widgets/ShortcutsDialog.qml:92
 msgid "Close Tab"
@@ -98,7 +98,7 @@ msgstr "关闭标签页"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["4449d5f9b0ba4b8f085e1c0894c790e4f99430585d68583309a9e392c41718a3",
-# "contextual:16f86f0f45ffca5376ed0794ebeb7e7f64052c32e5635a7f53a0ccc2eb150dc3"]]
+# "contextual:3f4fd3bc0e12de413450269f957e20556ab7f6c39492a26389b66647324f380c"]]
 #: src/views/widgets/SettingsDialog.qml:125
 #: src/views/widgets/SettingsDialog.qml:175
 msgid "Color Scheme"
@@ -107,7 +107,7 @@ msgstr "颜色方案"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["9794fff8866797f3dcb6319efbaa8c1a0d535db9783179c724fae2e487e7eb34",
-# "contextual:4b5e74c86b8b953d589837a3163b691c1bb0e8cb7ea1549d15a055fa92c83129"]]
+# "contextual:0cf9b8e3a26acfbb7d9b9e6644ec94e2ddc60b8671307ec2f6eef1948d20e9a1"]]
 #: src/views/widgets/SettingsDialog.qml:126
 msgid "Configure the color scheme of the editor."
 msgstr "配置编辑器的颜色方案。"
@@ -115,7 +115,7 @@ msgstr "配置编辑器的颜色方案。"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["e3797a3189dee3466039c0fbd6a6756ad350207887ae394502aa03c9ce5e1298",
-# "contextual:9172d382ca5081daa5ed26908d85aa01d0413c669d6682cd263d01501418dfcb"]]
+# "contextual:2052daf88ca01dd7c07c365abf50e70253f0841719ec2d1b42ec3339759687c5"]]
 #: src/views/PlacesSidebar.qml:472
 msgid "Copy Location"
 msgstr "复制位置"
@@ -123,18 +123,18 @@ msgstr "复制位置"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["5fcbb03e34b829ed3202bf79f09ed46a0684c0603e89d776a7cbd15777b00797",
-# "contextual:760d0c670736ec7563249dab8250883ee4599dca46cba79e61dbf36c86650be9"]]
+# "contextual:d189f34087f12c63d0cfc101dc77c506cafeeec723cbc312e8c3cce004f38fe8"]]
 #: src/views/editor/EditorView.qml:331
 msgid "Create or open a text file."
 msgstr "创建或打开一个文本文件。"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["92dc9d71bcbede086a9d89428a0de35690716e33655350ab54d833b4c106ad8e",
-# "contextual:42db7ab96e42bd20a65db6114e2099040a3f8f57c8df501fcea649193e92eb47"]]
+# [["d10d0a0d4f6f2f855f7ac72c6767955653c05b109bf2d385dbba791bbee79ba6",
+# "contextual:8e15de8842d3df98e5e464abf59ccc9ebf63ad6e3b2425b22be4d91199545b29"]]
 #: src/views/widgets/SettingsDialog.qml:309
 msgid "Current: %1"
-msgstr "当前颜色：%1"
+msgstr "当前：%1"
 
 #: src/views/PlacesSidebar.qml:265
 msgid "Date"
@@ -147,7 +147,7 @@ msgstr "开发人员"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["4e1449e7d5e505938ac1d0b7c392f67850ade1cd95cc7daa4e276889fa70a1f5",
-# "contextual:5133728e8b0fcf93dc8448ef2261d8e617b114ef6e5fc7dd19e1f0a0aefe481a"]]
+# "contextual:593bd3631e3e26c2426bee8a84d303eb85643871670d666b561ac06387e78248"]]
 #: src/views/widgets/SettingsDialog.qml:140
 msgid "Display"
 msgstr "显示"
@@ -155,7 +155,7 @@ msgstr "显示"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["5d611c724ccf045095d36d9f0f7fcc35d9ec5a590179dcb61b26f9e4dde5348a",
-# "contextual:dcd9e4c7b772199fe52e9936b2b386bc374755ba588a840ee31c5730fbe748d0"]]
+# "contextual:eb66a1eddcd9dc28e971df886c1ac7c679c3cddd0ddc02a87a7726c8d171c385"]]
 #: src/views/widgets/SettingsDialog.qml:87
 msgid "Display the line numbers on the left side."
 msgstr "在左侧显示行号。"
@@ -163,7 +163,7 @@ msgstr "在左侧显示行号。"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["2687ccdbb1d2288a8c7867ab8a17e3a70eade5d774aafd0d7eb7b12cbf8165cd",
-# "contextual:aa409b6de5755bbc1db594123ea0494f65cd7415016475c9e3869c4d992b4e91"]]
+# "contextual:be8b928e37a3118a7ce7d9e02c4ed1036b6f1acc97017fff4ca4086823aa8928"]]
 #: src/views/widgets/ShortcutsDialog.qml:144
 msgid "Document"
 msgstr "文档"
@@ -171,7 +171,7 @@ msgstr "文档"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["95216bc6ba0a4f73be85908df1cde7133e14563babc62ce7495e0d2d99943114",
-# "contextual:a82a33fffe09bbf802fce5d7133fb1f72e7efb33ca567e4e121996fec085b0cb"]]
+# "contextual:77a6e5dc4ba7cbc4fa8210d6a0894e8cc053047bd056d7c362ed7f2599966d63"]]
 #: src/views/editor/EditorView.qml:796
 msgid "Document Stats"
 msgstr "文档统计"
@@ -183,7 +183,7 @@ msgstr "编辑器"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["32e2d44ef6003ea0cd4214091c4be7dc379d5cc2c637000b552854bff39a70b2",
-# "contextual:c612e1d1948083e0146d6de151447b46063f86fa380c16b38c3774777b55af48"]]
+# "contextual:086d4a6aedfa5255bc023b3e69d49d43550ec2772cc87e63be82ff4a90135641"]]
 #: src/views/widgets/SettingsDialog.qml:308
 msgid "Editor Background"
 msgstr "编辑器背景"
@@ -191,26 +191,26 @@ msgstr "编辑器背景"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["3aca5531ec904eb13c45f8da7cf833e619e14dd92521734ad770dd89fcfe67e8",
-# "contextual:9c3ce1e61a82bd98b3f17d26748b69604fc5993f874fee0de4c924d3f1c4d70d"]]
+# "contextual:c3ed49ee7017a6bad297ac19167308c283294813a2149f32ebb8590b88bc126c"]]
 #: src/views/widgets/SettingsDialog.qml:113
 msgid "Enable syntax highlighting for supported languages."
 msgstr "为支持的语言启用语法高亮显示。"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["4be8002e9bf4087db4105445d60ef52768da44df58482d73771a4159c1bc02db",
-# "contextual:f941eb44112b01ced3e9a63beda3e8f03bb876921eb29f571596baae8e447113"]]
+# [["08d97c92a6a36228086e7851711cba3d965d48006f58bec96680208457843f55",
+# "contextual:97e700e002f1873d17ed69e49bc15a8b72a5ecaa4b140287be709748604aedb7"]]
 #: src/views/widgets/SettingsDialog.qml:292
 msgid "Enter a color in #RRGGBB format."
-msgstr "以#RRGGBB格式输入颜色。"
+msgstr "请输入以#RRGGBB格式表示的颜色。"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["827059ca609b353fd93649337a4dc3647575aa6d10c0cab5843e2907db2a80cf",
-# "contextual:eb1db63d62e23e583c9e22f19ce38f4cdfbb755b775851e120ab5ccd0d091f65"]]
+# [["6a74b4610ca1da510f6efb8cb439066fe5c427de353ce99e187f97e88e1bc8b0",
+# "contextual:7bd9a87a2a0f87c0f62a68339c6a7bceb7443c138d17d611cf199d8585462dcb"]]
 #: src/views/editor/EditorView.qml:669
 msgid "Enter a line number from 1 to %1."
-msgstr "输入一个行号，范围从1到%1。"
+msgstr "请输入1到%1之间的行号。"
 
 #: src/views/widgets/DocsBrowser.qml:61
 msgid "Filter..."
@@ -219,7 +219,7 @@ msgstr "过滤..."
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["3003318e729a860b606ed5cfb6498af51c048b943c922f488c1ecd81fd0aa982",
-# "contextual:de14d82346215541296966e5c37f22cd5da587ff46b0b1f8883acf44970d31bd"]]
+# "contextual:ac7c56f425acc4284b38740add50a3c4c87923c2f400bb24f6608872237a96aa"]]
 #: src/views/widgets/ShortcutsDialog.qml:186
 msgid "Find"
 msgstr "查找"
@@ -231,7 +231,7 @@ msgstr "查找与替换"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["078838da4218490b632f45a3cf74015fe030dd9d833c3db6e2fbe4b692616ecc",
-# "contextual:600d439bf104854fc6e2159242fdc0e1108274a7dd63fce47dcd9ae59372bfa8"]]
+# "contextual:f9c6e3bb978dbcb365dbe84f89624bb6cee7a2da139fa8aee5cc9809244b13d3"]]
 #: src/views/widgets/SettingsDialog.qml:18
 #: src/views/widgets/SettingsDialog.qml:145
 msgid "Font"
@@ -239,11 +239,11 @@ msgstr "字体"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["0e2852697d3ff7da276082ef8f2be7d38425f0f603cd2b554ce52fb1a832b3c9",
-# "contextual:e11df5d103e550ec4aefe7a9a5a7db52888d8642281276ff3f6487a04d82497b"]]
+# [["209ff3882118b3245fd2954543e83f90a0cdcb65122ac40e7d3c3f139a7a5cb7",
+# "contextual:751aa388b9bc1fefe1a0534d2ce3e66fdaaccab0b4b7411fe3829ab35d666c83"]]
 #: src/views/widgets/SettingsDialog.qml:146
 msgid "Font family and size."
-msgstr "字体系列和大小"
+msgstr "字体系列和大小。"
 
 #: src/views/widgets/SettingsDialog.qml:38
 #: src/views/widgets/ShortcutsDialog.qml:33
@@ -252,11 +252,11 @@ msgstr "常规"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["f88182fcd575be3acf9e7030e9c11a4c09083412ad42520a1952eb7612975575",
-# "contextual:5af3a60a465d5eb40566eeaca1a2479758289874bfcdfa82293735d73f0e16ce"]]
+# [["d2bb025a2e51c410b704733316c843087aae60f3b4a336c9040f28d637a47b3a",
+# "contextual:22f26f738172dd521fd727ae5c15ca1edb666a959c306d30c0e070a57fb09199"]]
 #: src/views/editor/EditorView.qml:686
 msgid "Go"
-msgstr "进入"
+msgstr "开始"
 
 #: src/views/editor/EditorView.qml:658 src/views/editor/EditorView.qml:779
 #: src/views/widgets/ShortcutsDialog.qml:220
@@ -274,7 +274,7 @@ msgstr "您最近打开过的文件将会显示在这里"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["c7ea10c948fefc40d3d35002dd9885e7b8630b09f354ab9cb7da2c5fc690dc1d",
-# "contextual:280ad12104c393e21fb70b934c0f7fdf59346dea2be0c22aed61c9ca90199598"]]
+# "contextual:9c6ab0a9ffba20cd7b372e50b9b6f911d6d0e23f690493262d7941caa88987f1"]]
 #: src/views/widgets/SettingsDialog.qml:283
 msgid "Hex"
 msgstr "十六进制"
@@ -282,7 +282,7 @@ msgstr "十六进制"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["10f6c8db8a48e1da638d852d92ed5f7b58eb1a4ddd18b4f5e2d2e6a5134b72a3",
-# "contextual:6bc96d31dca46553a8c6162455dc3b4b965c27b628f3de4cb8c4ced6a307792f"]]
+# "contextual:0fdd42e959bf9d8fcf6bb42e7e938d8aacc8f3503d4138bbabadefec8fbf49c8"]]
 #: src/views/PlacesSidebar.qml:235
 msgid "Hidden Files"
 msgstr "隐藏文件"
@@ -290,7 +290,7 @@ msgstr "隐藏文件"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["76af3dbc0795546513eed90bf8ac430396ee32ba29958611560ccf8d4e5675cb",
-# "contextual:bcf059a3a9cd2feefb70701fb310c4ceecf1dcf15b72387471ba233cb5e52e69"]]
+# "contextual:8ca563d81e6518da95c83e8f7f21fd934f1ed1a8c9930bc954817ea13398e09d"]]
 #: src/views/editor/EditorView.qml:722
 msgid "Hide Side Bar"
 msgstr "隐藏侧边栏"
@@ -310,7 +310,7 @@ msgstr "修改日期"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["1db768f6d992b8011350100938b99819af44cf57daaf71d136449dc7844fb67d",
-# "contextual:342dc8286fe2f8e78707e7c83f639f29243393ea5b9c4f46eb7fa84a4c94ab00"]]
+# "contextual:d45d9dd67d66cc65694327d5425813dfa6fc9cc91f1470a5603ce95b2a622cad"]]
 #: src/views/editor/EditorView.qml:282
 msgid "Move Left"
 msgstr "向左移动"
@@ -318,7 +318,7 @@ msgstr "向左移动"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["5ac956dca0c5e9e8559ce9a1e438ed72ce6636d1130429deb7b077d39327f537",
-# "contextual:b573d9d57f7089d98096f7f59614d6ed8abcd83327422d7f8b0794c9302b280a"]]
+# "contextual:0e7a226f5a22c28f1a515d0a9f008a5bf489b866de8ca0b9c5501a8ba02fc5fc"]]
 #: src/views/editor/EditorView.qml:295
 msgid "Move Right"
 msgstr "向右移动"
@@ -330,18 +330,18 @@ msgstr "名称"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["50ef2f4cf6a46924459c7e75f097e86feedf919017a9704eb90995c8b4dd1d1f",
-# "contextual:44425f2ef2a7fb288d44d542c4dab88c2554cb2df74fd1e590dd9091dced036a"]]
+# "contextual:178eeacb05ed1301965e8ec5f812ecdd4eebb8c096064ec1d82da979afcfeef8"]]
 #: src/views/editor/EditorView.qml:713
 msgid "New"
 msgstr "新建"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["5d9acc8d580cab0f62d9f36656bf16572fbca05acff5216ef6b3dd961560bed3",
-# "contextual:269cad467508a5c167db50d23ea7bb23f0645d285a56555462a6a47c333c301c"]]
+# [["5ea669c7ce760b76e3ca91fae103af6772cdac7001ef2431dcd59d4757a0db88",
+# "contextual:86ee42ec112bdc66f3f2824827697929bc9e132be880bd00916a8c05f9bfb6fb"]]
 #: src/views/widgets/ShortcutsDialog.qml:75
 msgid "New Document"
-msgstr "新建文档"
+msgstr "新文档"
 
 #: src/views/PlacesSidebar.qml:211
 msgid "Next"
@@ -350,7 +350,7 @@ msgstr "下一个"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["87df738d99c7b2590b1f19a5c304eb1d8eabf76298612d771866c0633e9a90aa",
-# "contextual:43ae3c9fc5e4e94b24b89d7cde2aa9fbdfcb05fd276c240c9b37b6b7988d9576"]]
+# "contextual:24ac0290a30bf905b61961f855437e72a01f088769c3074c3e7dbee30bf5dcac"]]
 #: src/views/RecentView.qml:26
 msgid "No Recent Files"
 msgstr "没有最近的文件"
@@ -358,7 +358,7 @@ msgstr "没有最近的文件"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["ecef8a87fff05ec5d01b2141035e30717a5b3ca68875048da294c094d3f7f7e4",
-# "contextual:7db489458659916b04e6714c75cc5a45cb8536a98966ee2b2504bc993c0b4021"]]
+# "contextual:b211ccb9456ee6728b7389f28c1396e0f4a536bb8501a17dd190b868f0a9ac28"]]
 #: src/main.cpp:39
 msgid "Nota"
 msgstr "Nota"
@@ -375,7 +375,7 @@ msgstr "打开文件"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["fcf8b4bff0df782ddd4408b926862de7aa3a38be14154c38c050f4d630ebf418",
-# "contextual:17eb4c182e90a15d144f6d9d587d3888e081e1eb2dca22ff687492e56e87fa5a"]]
+# "contextual:99281f40b3334dff6f65c98b8cd931ca8fc67998b373ecf36f21c57eaa1caac6"]]
 #: src/views/PlacesSidebar.qml:440
 msgid "Open Folder"
 msgstr "打开文件夹"
@@ -383,7 +383,7 @@ msgstr "打开文件夹"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["b8a8aa31414a306dda203479b617b9f6ea4c9cff549a17b7791283312cd8f1e4",
-# "contextual:4a38cbf45dc335175e0c6f02257e5f312f356b2fd06c9c278a7c1c067a4119bd"]]
+# "contextual:6944f0cb4d8203108e017bc6bf75a22593b85b83fc94baff5d7038a5fa28c63a"]]
 #: src/views/editor/Editor.qml:124
 msgid "Open Here"
 msgstr "在此打开"
@@ -391,7 +391,7 @@ msgstr "在此打开"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["f742fd2669aacbfd4257e3dafcb60fd0063959ca3f6c26fb4d7ea08216bbeaaf",
-# "contextual:1bc20ed7db71e62cf26672a222cef158e5fe45d8f8512caac2a11a30c973b4e1"]]
+# "contextual:c754fc6e9bd2601ed3edb52c178bd332e6efea8ed3aae2d686874d3b9359a289"]]
 #: src/views/PlacesSidebar.qml:448 src/views/editor/Editor.qml:145
 msgid "Open in New Split"
 msgstr "在新窗口中打开"
@@ -399,7 +399,7 @@ msgstr "在新窗口中打开"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["8af2e971d4a93c856e5dd00dbc00635e735c695a76536310ae76f0c45ca6b262",
-# "contextual:fbedaab93f5f6414edfb5a3d43a23ebe283479940a7f23391d2072c83c5c8cbd"]]
+# "contextual:fcfb795926b553fa541063f7f30387aa85fe55e408efcb7d4277567670b638d0"]]
 #: src/views/editor/Editor.qml:134
 msgid "Open in New Tab"
 msgstr "在新标签页中打开"
@@ -411,7 +411,7 @@ msgstr "位置侧边栏"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["f1de1e2621deb2e14e32a992e8e0cd6d5e88b2f2352d52c4daf06826a274b5e0",
-# "contextual:6963e333586b411ca117ec8c9ef3904da426b1c9d6ad7c4ed020f0c6a23971f7"]]
+# "contextual:23ff46419d69c1898d63e042816e41d7bec91c84742a5c4d49dd9a86f16dd872"]]
 #: src/views/widgets/SettingsDialog.qml:250
 msgid "Presets"
 msgstr "预设"
@@ -423,7 +423,7 @@ msgstr "上一个"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["a686e643645252726299e5f2c68186baaaf55a3991c22c44d885c3d78855b44b",
-# "contextual:4ba7102769817221aeab074e7164f0d0ebd7c1da413c796ed81a1508d1a07362"]]
+# "contextual:dba1233d5c9de26493e384e36d2b07d164489945590eac99da9c492f05724f84"]]
 #: src/views/editor/EditorView.qml:706
 #: src/views/widgets/ShortcutsDialog.qml:57
 msgid "Recent Files"
@@ -436,7 +436,7 @@ msgstr "重做"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["1a29f1d0aaaa0011bc7494b7bb342db088b4c02c0f0cf8295d1eaa906470bc73",
-# "contextual:7947c52dd97d34163d9dd5ac819cf2d88e8b084c83f2de299509c2078cb15ff0"]]
+# "contextual:74cb4e72307d0f40c2ec5d568d48d3019c0cc73e1ff47fae4296bb5330d285a3"]]
 #: src/views/widgets/SettingsDialog.qml:69
 msgid "Reopen the previously saved files and tab layout when launching Nota."
 msgstr "在启动Nota时，重新打开之前保存的文件和标签布局。"
@@ -444,7 +444,7 @@ msgstr "在启动Nota时，重新打开之前保存的文件和标签布局。"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["131b13aa265996df5823e98d08c6e48659c1ff809eb97baefa528ce8e3b48021",
-# "contextual:950f9337123d524c84c77769af1373a74e11be3aafe5ebf0af58474c99e746ac"]]
+# "contextual:6f5e460a70ab583aff265a242781b2cce543993672889dbfe37d40fe6a19561f"]]
 #: src/views/widgets/ShortcutsDialog.qml:203
 msgid "Replace"
 msgstr "替换"
@@ -452,7 +452,7 @@ msgstr "替换"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["cbe48cfa3a55aeea5fafecd04ff503b456955da8ef755c9e8a86d6fd5632f739",
-# "contextual:947ced9cc706c64469a24c9f735eecf1dcefa4af9e31f92d8b748468c9a24be9"]]
+# "contextual:5b4305feeb93e03c59dcf4fe05c3fc51420a13335e51bd64016dfbd43ea4e62a"]]
 #: src/views/widgets/SettingsDialog.qml:68
 msgid "Restore Session"
 msgstr "恢复会话"
@@ -465,7 +465,7 @@ msgstr "保存"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["1232eb44296bb8cf6b76dc218e91bfea0cc3fb82b51776f35a55937b739a19ce",
-# "contextual:8a417bef96a392b11981c77d02fa4cc1415c71d676aa01a3f0677439cfc65308"]]
+# "contextual:2f5a8f827dc81f07b986f112bda91bcfa0c6828f285689d52243ff519dece24c"]]
 #: src/views/editor/EditorView.qml:763
 #: src/views/widgets/ShortcutsDialog.qml:168
 msgid "Save As"
@@ -474,7 +474,7 @@ msgstr "另存为"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["369b82fa0700db02690ef7cf6750a851fe1380eca04d09d79d8e4ca8d46db614",
-# "contextual:c728b21dfdbe969738e4f2b39f164eef8900f63abe588234e73df45a51fda032"]]
+# "contextual:6cb0d400a9819a3cdbebd764ca716752b8a78a253a178eb5ad03ea2dba0c0068"]]
 #: src/views/widgets/SettingsDialog.qml:327
 msgid "Select Color"
 msgstr "选择颜色"
@@ -482,26 +482,26 @@ msgstr "选择颜色"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["d0a8a745c370affcc1729d59b01a09058061e03f9af29fdb2dcfc3997846a83e",
-# "contextual:341a62d6bc58fbf3cc89f4d204ec33abfc55e92cc1529a087ce4cb61c33ba84b"]]
+# "contextual:0f73b9e10262724986b15f032370fbd0c5d3dfbc116e548dec9a71fb494398f8"]]
 #: src/views/widgets/SettingsDialog.qml:222
 msgid "Select Editor Background"
 msgstr "选择编辑器背景"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["629500eff765053d54962d02e970bdcebbe56cbd28ebeba59d70ef53ad55a0fe",
-# "contextual:0cb4747c62c5ff837e2831b6dfeb0410bec535ba3403c06ad26307d01a471f68"]]
+# [["a21dee8c9fbb7de68673dd5d15ab9a0514b59747aa80638b7773b1be2c9f6668",
+# "contextual:447f5af524b3b5489c0056ca1bf3ac961ae4e7a3363c472a5ed3a91c28d70f14"]]
 #: src/views/widgets/SettingsDialog.qml:251
 msgid "Select a background color from the palette."
-msgstr "从调色板中选择背景颜色"
+msgstr "从调色板中选择一种背景颜色。"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["8017748e6b9ff2771f57657ea3a3d3469d4842dab02c407cc91f38dcaf747a0a",
-# "contextual:cb2a3906fed67e1933badabaa1b76a9d63bd78e8fb6550be5d953d5f56feea9a"]]
+# [["04403ab7fe0f62891c1db79a7f216abcd6a3e35d58dcdffdc45613fe03d9f315",
+# "contextual:28b56bcaada1b6ea6554bf4a89b738f4ed6b3eeb77225369b3ebec0978020d5d"]]
 #: src/views/widgets/SettingsDialog.qml:337
 msgid "Select a color scheme for the syntax highlight."
-msgstr "选择语法高亮颜色方案"
+msgstr "选择一种语法高亮显示的颜色方案。"
 
 #: src/views/editor/EditorView.qml:609
 #: src/views/widgets/ShortcutsDialog.qml:126
@@ -520,7 +520,7 @@ msgstr "文件夹靠前显示"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["1796712cc865893f4fd4b05edc85166e2fa9aff74d093bdb131858b7beec99e2",
-# "contextual:b91805068ec4bcf179d407dea01ead643f3f722202a6251c62b3ec2a9666f0ed"]]
+# "contextual:f593003bda6d683ad95a549cb39057b41afc14d7781cf026c8c5cac525ffa0fe"]]
 #: src/views/widgets/ShortcutsDialog.qml:109
 msgid "Show Shortcuts"
 msgstr "显示快捷方式"
@@ -528,7 +528,7 @@ msgstr "显示快捷方式"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["d97efcf76cb0979dbac18d47d68ea7a1ac931df3d68c9aa07b617af80df7ef0d",
-# "contextual:bcf059a3a9cd2feefb70701fb310c4ceecf1dcf15b72387471ba233cb5e52e69"]]
+# "contextual:8ca563d81e6518da95c83e8f7f21fd934f1ed1a8c9930bc954817ea13398e09d"]]
 #: src/views/editor/EditorView.qml:722
 msgid "Show Side Bar"
 msgstr "显示侧边栏"
@@ -536,7 +536,7 @@ msgstr "显示侧边栏"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["ab96a97c44ce1b7a1b02f47b325abe20955582337598bdc953bbbcb035b4936d",
-# "contextual:fdd916c053851447937c587004dd14b7e07644d93fd49b51400ac1840ecdbee1"]]
+# "contextual:70e19e71589e7995a6504d447731f793136423a4fcf3723f40162d231f0bbb93"]]
 #: src/views/editor/EditorView.qml:496
 msgid "Show Tabs"
 msgstr "显示标签页"
@@ -544,7 +544,7 @@ msgstr "显示标签页"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["037c31ec9ecfbba78632c79c7e94923a2622769f883b27345b992342c21f528f",
-# "contextual:c22d0b8cb47e2669ce6e880c3f19f6371c87474d2c028e2bcbee06bc353220aa"]]
+# "contextual:f33dac8d492dc09594eaaa63a56b217581dd778aebdf0b5170ccfcf5173e820f"]]
 #: src/views/PlacesSidebar.qml:464 src/views/widgets/ItemMenu.qml:35
 msgid "Show in Folder"
 msgstr "在文件夹中显示"
@@ -556,23 +556,23 @@ msgstr "大小"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["6d57d442f6c838eb6a0bdc9e06d3ee930ed49d421614b2d8987ab50b9e5b17ce",
-# "contextual:ec6e33ecf85b3953e4a98ad08e45154cd9064c135b90bc5032edbbd199be6ac6"]]
+# "contextual:d0792ef321c5f738b254ac4b7dd8c25326cb0766167215ac70ece8ac6e2b3864"]]
 #: src/views/editor/EditorView.qml:786
 msgid "Split View"
 msgstr "分割视图"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["b4e0786205d0c878b609da8e069b2e29926f4d77e1cc815d56a3edb165a0df9a",
-# "contextual:5015d31710b87f141a780e84bbf1d284571ab070e0c15a0371ba1a6615fc843a"]]
+# [["6bbde83d85c94abb4e8aac00986b3f6f9c2ba881f0078264b3620e6b1ee83152",
+# "contextual:d2a284be5e3b805d551fbcbeba417cf57fcfc1796e98a3b23955f78a8ec7f2ee"]]
 #: src/views/editor/EditorView.qml:330
 msgid "Start Writing"
-msgstr "开始编写"
+msgstr "开始写作"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["d292233171b1bd74f19075abb4ee4baba13841106efbf760ae917c29a30d8260",
-# "contextual:e2af6c695128ff7499bb21a91d6e3d0c09cf3113840119fbbe351408e84fd491"]]
+# "contextual:4214a1a188cdda84acb9c71e6902f9bab7c2b6d51066ca673893ead60f067066"]]
 #: src/views/widgets/SettingsDialog.qml:336
 msgid "Syntax Highlight Colors"
 msgstr "语法高亮颜色"
@@ -588,7 +588,7 @@ msgstr "Tab 空白"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["7b5f21228a301b81ca7415e1d66eeefe31133ef11eaa2eabc066c2d2c7862244",
-# "contextual:80d093e434979b0d8a77756c249a83db4a08c4dda0f1424ab87af60241adf435"]]
+# "contextual:57cb3197e79355635f225fcc69eeb4d70e5011f6040f4eae1c59d18470791670"]]
 #: src/views/widgets/ShortcutsDialog.qml:237
 msgid "Toggle Document Stats"
 msgstr "切换文档统计信息"
@@ -596,7 +596,7 @@ msgstr "切换文档统计信息"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["83d7141f672eecfee619f2e58226ba6139813498fdcd162705936d0a995bc96c",
-# "contextual:b51725954f83881c9689c5b3d3d9ee7bba8c56c0d701310e37f69e09c3a64342"]]
+# "contextual:7365d6bbabe51dcafb3fc379a191bf39629509f687ef11ac7d3cadbb1e6e1ca5"]]
 #: src/views/editor/EditorView.qml:101 src/views/editor/EditorView.qml:378
 msgid "Toggle Side Bar"
 msgstr "切换侧边栏"
@@ -604,7 +604,7 @@ msgstr "切换侧边栏"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["c32f4edfb5175a9939ae2b00857cd0c35672d23759e5d3e3ad78650d1b454eea",
-# "contextual:b52131e2f0c08d24397cc1aa128b6b9e8533399822b6c91cbff06c2d6879ce47"]]
+# "contextual:b85266762f0a0184ddccb31cf53b01a36db83aff2a817778ac0a0065a1f4a19c"]]
 #: src/views/widgets/ShortcutsDialog.qml:262
 msgid "Toggle Split View"
 msgstr "切换分屏视图"
@@ -616,7 +616,7 @@ msgstr "类型"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["926a50b98ece2667069d47bd532e8ae1fb23218868a8f289c09937478f717c7a",
-# "contextual:98954e74fd3d6d6ce2d781ac325b723ba79df019a1666e2a4230a4458f20734c"]]
+# "contextual:2087b0ca285e0562b239eaa6706dc30703ecb286f7e515cb381ae7931b41060a"]]
 #: src/views/editor/EditorView.qml:739
 msgid "Undo"
 msgstr "撤销"
@@ -624,7 +624,7 @@ msgstr "撤销"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["daf96efc3dc8447ea1e47b3e85b6f9918689277f50cf33248da5fc55085ae6c1",
-# "contextual:a4a2b76c8d7f1b69a39dd32ce450a67a10723a769248013ec5de2da2f5cc5b08"]]
+# "contextual:118230fe0ecab6824b6a3e5e85662bfeac18ce99ed941660a507d178393f4c57"]]
 #: src/main.qml:135
 msgid "Unsaved Files"
 msgstr "未保存的文件"
@@ -635,35 +635,35 @@ msgstr "上一级"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["3e07e6d4b95c63061baa228e903b95f3862b46222e26324753389ace88c24e4f",
-# "contextual:630be11ece516c649df32188578f3e677f3529b5b75007cda4e58f0c63bb78b1"]]
+# [["464c1ef2402637e869c6445587147b52d2304eaac8baf41c16e4c6a94dddf058",
+# "contextual:2e2e8253929e5af85528970447a172b5f236930d37e5536b046f71511693e9d1"]]
 #: src/views/widgets/SettingsDialog.qml:284
 msgid "Use #RRGGBB format."
-msgstr "使用#RRGGBB格式"
+msgstr "使用#RRGGBB格式。"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["db8db0530432bd1596cd1ef21016dfc12392548a4b82019f1b1d7a315e0a55c0",
-# "contextual:25e051934ee24fcab712a67a8252936e6567b2adf003b7d322871028ef7c05b6"]]
+# "contextual:246d39e8ab9dbb6058c734ba1a1454bc99f8de5366eb14594783f51b109149da"]]
 #: src/views/widgets/ShortcutsDialog.qml:255
 msgid "View"
 msgstr "查看"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["f7daacf20ba06e38606fdb116c0bd9ccb0ad7cbfb294216b68b88b0c70fe2d6f",
-# "contextual:450b9b54d6a8398fc8f73af8a7e44fc5c7213b02ad417b8c893ceef5cff95bb5"]]
+# [["e42bb16f73af26d8e4db2e890567cbcca1399fcba9bc101b418ac2b44e87c1c2",
+# "contextual:84b300acf18e25ad2fab2e98a6153df8f08d191e6aca3c47ad5efcd192ae3cb0"]]
 #: src/views/widgets/SettingsDialog.qml:99
 msgid "Wrap Text"
-msgstr "文本换行"
+msgstr "文本环绕"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["42b88d32e6289d46224754312f8899a704a4931cd880e05ab0688cbe643a0f43",
-# "contextual:4f65501396348a525fe102b1b775c0ac55cd121659b5659e83718df56b7151ff"]]
+# [["5ae1742b6e8ce8df8c20e6c4754bd31c19811da75b0b03c94e4f9e5fbee627e0",
+# "contextual:4abbd47f0c10bbdc4e8c45346d43f84453949ce44e8f1cb1c0ec27703a3e0b67"]]
 #: src/views/widgets/SettingsDialog.qml:100
 msgid "Wrap the text into new lines."
-msgstr "将文本换行显示"
+msgstr "将文本换行显示。"
 
 #: src/main.qml:136
 msgid ""
@@ -673,16 +673,16 @@ msgstr "您有未保存的文件。您可以返回并保存它们，也可以选
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["1dfb3047c2d59b671b24dc4af1e39339904d9f77c81e4d766faba7fa3f0fd7ef",
-# "contextual:4af1f648b1d5163ff406c9fc3f4bb46c1c7169a7e169bd83709b901a03038bcc"]]
+# [["b8aa61f528c00d70a81c48569d0949383b2ebb8d50f33e3b36d105b3fd1f8238",
+# "contextual:22b84504e906832a87845b2c9065d0477a98605dee281f7b1a46fefd8679c697"]]
 #: src/views/editor/EditorView.qml:690
 msgid "e.g. 42"
-msgstr "例如：42"
+msgstr "e.g. 42"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["9c9e257ab14b68edb43144a28270f56c8cded8aee2b4573554149e4a1e22e9b9",
-# "contextual:8b7136618d7936788d7db4e4bf1717943a92b77bac1b8aeaa8816b570f140c83"]]
+# "contextual:3544d7d5f901534a91095da4f8512b324127629c7f60592f02e8ece07c940d5b"]]
 #: src/main.cpp:43
 msgid "© %1 Made by Nitrux | Built with MauiKit"
 msgstr "© %1 由 Nitrux 开发 | 使用 MauiKit 构建"

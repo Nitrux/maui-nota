@@ -20,11 +20,11 @@ msgstr ""
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["3ca6670ebadca4c98cce886cd671f30520b3d167055e9fe585f50d10fe15ca6d",
-# "contextual:f5d1a9e8510bcde57761295af5bc4b2d16273d9320b07b17a2505db482d969f5"]]
+# [["ba344e37c8ce46ba8e3b6a941d615e8bc1e3d2a6966eb675261d0f00a6092583",
+# "contextual:9899b54ebcd13d953c1fe25141c93972d872afbbe4bccc5fa2c911018b9f2c65"]]
 #: src/views/editor/Editor.qml:174
 msgid "%1 lines / %2 words"
-msgstr "%1 Zeilen / %2 Wörter"
+msgstr "„%1 Zeilen / %2 Wörter“"
 
 #: src/views/editor/EditorView.qml:616
 msgid "About"
@@ -33,7 +33,7 @@ msgstr "Über"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["53a7eab117f2d1ce1f6df205b22e2c5578ff369d59c8564cc05cec8259839ed3",
-# "contextual:cfdf2c63a9a7145ec69b72c3cdc0bd6c255d77024b541200632d62a7dc080314"]]
+# "contextual:1e546feab9df1ca572b5fb9ae1324f54286a44f599a816d30682e84699c87094"]]
 #: src/views/widgets/SettingsDialog.qml:227
 msgid "Apply"
 msgstr "Anwenden"
@@ -60,28 +60,29 @@ msgstr "Abbrechen"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["ec3c370e539387111ef19f29d8af80abcbc68c637a2dbb61c31633d4a666fc0d",
-# "contextual:4a2e99d45130b4e66f0eeec95488eaf11902f2c757cb56edc9094c3c99591aa9"]]
+# [["a41f1410d3fb82914f0cfae0116e9de1245cf4748d97a5308eca805fe5975d54",
+# "contextual:2cb5a2ebd6846ed2138ad3f27252733542306e87c698183470be9a356ceb55bb"]]
 #: src/views/widgets/SettingsDialog.qml:230
 msgid "Choose one of the presets or type a hex color."
 msgstr ""
-"Wählen Sie eine der Voreinstellungen oder geben Sie eine Hexfarbe ein."
+"Wählen Sie einen der Voreinstellungen aus oder geben Sie eine "
+"Hexadezimalfarbe ein."
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["5b2c4e1f86ffba68a91fad4d946add7f28cdf35931a40678e65eecd445c9910d",
-# "contextual:c6fc4e0ee06dacf5bb53d852cff9760898f597ae3b31e95ca2b0b3573456c516"]]
+# "contextual:2e1e2a1b45cdadec705f1f8cb869d3f0a04217591544e5996e6ff3d88d349a25"]]
 #: src/views/RecentView.qml:89
 msgid "Clear All"
 msgstr "Alles löschen"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["e6dc37f5588de1233876a6f8d5e36267e03115dcfaf342af6f2a9e8678fc3ad5",
-# "contextual:4a7b7c94bcc65fb9422b0151e6826cad9381046ab6c66a7b1963bfecc05d0bf4"]]
+# [["cc8d7d3b934beded5f3d58810d76e12aeef8e17c47c18982adfa89cafeb751df",
+# "contextual:a338204f0fcfefede252a9f739f6ed15c8c8ff75cae16b73ca1982b577094e17"]]
 #: src/views/widgets/ShortcutsDialog.qml:278
 msgid "Close Recent Files View"
-msgstr "Schließen der Ansicht der neuesten Dateien"
+msgstr "Schließen Sie die Ansicht der neuesten Dateien"
 
 #: src/views/widgets/ShortcutsDialog.qml:92
 msgid "Close Tab"
@@ -95,7 +96,7 @@ msgstr "Farbschema"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["8779c32d995210f8825e303ac0b40c4b9e91b9d06c94eefbd5dc7aa884b28e0e",
-# "contextual:76e129924cb5de5a4e9b175be5a3d2acb865c2aea60c303a8ba7cf4b2bd6da8e"]]
+# "contextual:0a5decd39c7773e95feb904805525b8d9b1953587690d12f265361a3d5d15033"]]
 #: src/views/widgets/SettingsDialog.qml:126
 msgid "Configure the color scheme of the editor."
 msgstr "Konfigurieren Sie das Farbschema des Editors."
@@ -103,7 +104,7 @@ msgstr "Konfigurieren Sie das Farbschema des Editors."
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["44942d1a8d5304efaec261d06e10f0dd6e72847b5233ae23cd142dd96ffa2f49",
-# "contextual:0aeaf785e82f0b08c2c484798aa65491d14f7b3e3d496840ca73499ba3f73161"]]
+# "contextual:aebf4bb9948c5b2ce66331fad8e67d6483697242991e1d63980ad62e1e2b1eba"]]
 #: src/views/PlacesSidebar.qml:472
 msgid "Copy Location"
 msgstr "Ort kopieren"
@@ -111,7 +112,7 @@ msgstr "Ort kopieren"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["ba10550d651fd4392e6e4825f8e6e1c2128fa3226ab50da6f8f961113e1a1ed6",
-# "contextual:c74d4d90d4edd242f4bccb4af1c01e68bb8338851513d981640b87476ff8e8a4"]]
+# "contextual:f511efad641e5243005ceefb57c9a59412b96b2d2f727a9204d31178066ec665"]]
 #: src/views/editor/EditorView.qml:331
 msgid "Create or open a text file."
 msgstr "Erstellen oder öffnen Sie eine Textdatei."
@@ -119,7 +120,7 @@ msgstr "Erstellen oder öffnen Sie eine Textdatei."
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["2aec99e88a8cb42aff968f86388a8e1e40c0edb95b82eae9910820411dbd85f0",
-# "contextual:020a172dc4b68880c7dd8a85a93724bd6b9d57b17c604cbe128dceef5f48cbd9"]]
+# "contextual:22c01d8b5e4fb89fe8404f0cb87f19301c0a1892f5d655aea0029b4697ed05e1"]]
 #: src/views/widgets/SettingsDialog.qml:309
 msgid "Current: %1"
 msgstr "Aktuell: %1"
@@ -143,7 +144,7 @@ msgstr "Zeilennummern an der linken Seite anzeigen."
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["836ae935629796c14593cc87e3844a861cef5cabf0ef10f0f2695f4cb3e8317b",
-# "contextual:d3fe0b45b25f3c57319b4df89c85098c7b64dfeb96daedd6f6710a7928e71b91"]]
+# "contextual:605235e2172452de97aece0a493d79d11b83d24ddaec9121625743137c5a4912"]]
 #: src/views/widgets/ShortcutsDialog.qml:144
 msgid "Document"
 msgstr "Dokument"
@@ -151,7 +152,7 @@ msgstr "Dokument"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["652f9053a589dc617b0b6d22ea63c40de7a94092643acde49e9835b9d5f0dd8f",
-# "contextual:359392127e0b38d2269b17a4f5887609336c708f73731afeb267570905c1d414"]]
+# "contextual:eb385ad214ddd0332e32a3b2090f095562970ad761734c5ee02fe00471a067cb"]]
 #: src/views/editor/EditorView.qml:796
 msgid "Document Stats"
 msgstr "Dokumentstatistiken"
@@ -162,11 +163,11 @@ msgstr "Editor"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["1528eb0525d3dbae49f53d7acab991ee84f4da71c6eaf4498c41022191214aba",
-# "contextual:2cb572f4f6a7706cf075d8cd6020ce738120d28efa0f32160c2f98500e017c3d"]]
+# [["35d80b8ff5b61d4a48cd8f52b3e4a068abaf8a23bb23654d0d28898191169f73",
+# "contextual:ffa042d9539b4896afab8335febc0600518718f0bc54dd0ae8802c42a748f1a2"]]
 #: src/views/widgets/SettingsDialog.qml:308
 msgid "Editor Background"
-msgstr "Editorhintergrund"
+msgstr "Hintergrund des Editors"
 
 #: src/views/widgets/SettingsDialog.qml:113
 msgid "Enable syntax highlighting for supported languages."
@@ -174,16 +175,16 @@ msgstr "Syntaxhervorhebung für unterstützte Sprachen aktivieren."
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["6fafe47930c0e5920bd51f92db6558f8e8f3a4da8ad3db05e8eb199ac16f117e",
-# "contextual:05021df727e59faaf3e526e841582f36559ffaf135d9b215ac08a48b74a771de"]]
+# [["c52d563e87e53e32fc5f4858626eb3e44c80d25d753671cfe1bb20d266eb1a3c",
+# "contextual:bd212486bac120d966dc46ad59b1ea1d45dd6b516124a7f98423ae3b1af10334"]]
 #: src/views/widgets/SettingsDialog.qml:292
 msgid "Enter a color in #RRGGBB format."
-msgstr "Geben Sie eine Farbe im #RRGGBB-Format ein."
+msgstr "Geben Sie eine Farbe im Format #RRGGBB ein."
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["3b2822e3bd53644e9ce8982378d1477f11890580f8bc83bede89866c509cf2ac",
-# "contextual:16326184a807e2a9234f4d1f92614ddf8f01a86c0a2eca035da6cbc7e4c0d9b8"]]
+# "contextual:8b2db5be0d575c39dce5b6e3e314cd6609eb7345fa542eed1cec87dc86921b65"]]
 #: src/views/editor/EditorView.qml:669
 msgid "Enter a line number from 1 to %1."
 msgstr "Geben Sie eine Zeilennummer von 1 bis %1 ein."
@@ -195,7 +196,7 @@ msgstr "Filter …"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["dd097e77dd737a2ac71a1f2faa492711111dd78d77d8ae7d9067c57b01e78810",
-# "contextual:b778f78ee041f1a99ea848efe713dcf9973734cbaa87447cfa6560d4aab3e004"]]
+# "contextual:995d24f9d9b0123a685474940b9f8131200ca69f913ec3213414fb950294860e"]]
 #: src/views/widgets/ShortcutsDialog.qml:186
 msgid "Find"
 msgstr "Suchen"
@@ -220,11 +221,11 @@ msgstr "Allgemein"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["1e14bdf34c3bdead780c582d28dc480c41fd5ccff905feece9f57b962f726eb2",
-# "contextual:16c9dacd0e8afcc67da2c12ec5e53ebc09cbad29b0266d3101db4bdc9abba575"]]
+# [["257a1f663643ffa9797584710ea0b3d7670ab345ef2a3b12a535038418a1f656",
+# "contextual:1d2fb1cf79b7505d187da8b6f404a12c830c38a6c3df3932909a16325eb6c7ae"]]
 #: src/views/editor/EditorView.qml:686
 msgid "Go"
-msgstr "Weiter"
+msgstr "Fortschreiten"
 
 #: src/views/editor/EditorView.qml:658 src/views/editor/EditorView.qml:779
 #: src/views/widgets/ShortcutsDialog.qml:220
@@ -242,23 +243,23 @@ msgstr "Hier sehen Sie Ihre zuletzt geöffneten Dateien"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["69493e6f1a6957cad7e3ece5267a57e8a8ed035b5ea5fd7e360ce9eb2405c30b",
-# "contextual:5bd8fabecb3a234e7137b39096717fb10d45736ffdabed5cbfdc6e7fed73fbae"]]
+# "contextual:149946def96785e28f32e221ef12ead63e692ed41ca0c9ebe0aad6fb634b2718"]]
 #: src/views/widgets/SettingsDialog.qml:283
 msgid "Hex"
 msgstr "Hex"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["cc6938676f43fa126b35046974cfe67d3fc1ccbef5121d8fbf5e43a64d071625",
-# "contextual:83aad8633f991b8e6aa3129595fcbc8b3c15f73bf5ea241f44904f8692de281c"]]
+# [["4af0c48cccecf2751f6a4a7330643ab7225511ae6da184d26825e469c540e990",
+# "contextual:6247a9d9843953047b318264378bf7d23697cd2fb94d34dee80026c13d46cb08"]]
 #: src/views/PlacesSidebar.qml:235
 msgid "Hidden Files"
-msgstr "Versteckte Dateien anzeigen"
+msgstr "Verborgene Dateien"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["d9a105cbdf4597fe8cebc8050c8391cfbf658b3b932e9ab9e6a6989930feaa1e",
-# "contextual:0b35c7834cff5374fa1df7ac4d93a2f4907a9530701d4ebb046dcbc34ecfc394"]]
+# "contextual:523fa6e8f1af9a7a161eeee791a3f7405933d666b44cfbb0f2fbbb087c3dd169"]]
 #: src/views/editor/EditorView.qml:722
 msgid "Hide Side Bar"
 msgstr "Verbergen Sie die Seitenspalte"
@@ -278,7 +279,7 @@ msgstr "Geändert"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["7d61148b04f05fa8e2952b95c3fbe55a37b92c4107977431f0fc7644a3d27e63",
-# "contextual:69b272335dbd7b76f3b386b0bd0100eacdccd319f9b54d6cc6ef1deb8cd6776b"]]
+# "contextual:7de27e0f89fab84520d6732769d40a481f256d68e79b36193ad9a6e0ae76f400"]]
 #: src/views/editor/EditorView.qml:282
 msgid "Move Left"
 msgstr "Nach links verschieben"
@@ -286,7 +287,7 @@ msgstr "Nach links verschieben"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["0c93efcbcf5938595b7454df04876022725633e96d2cf91c419b71bd79566c54",
-# "contextual:f79f8795644bd91c308633f5be6c64f611911de24315c8bf3d7f8e320f4f6f5f"]]
+# "contextual:c75f0bed60debf1e7d4fae5694c67ce8b8ab13dfc990af2814d7cbba9f1bc357"]]
 #: src/views/editor/EditorView.qml:295
 msgid "Move Right"
 msgstr "Nach rechts verschieben"
@@ -302,7 +303,7 @@ msgstr "Neu"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["5140bdc28fa204afc4572edcb2e4e22c07e930c2b1fc01ecacb87510be89926d",
-# "contextual:9af90da7d947851e1ce057b3d33823773270cc9df1369e542428a436f55be244"]]
+# "contextual:5ec43d072a7a9819c352293835672e2c8071f32068959c3f5f74de2f1408d336"]]
 #: src/views/widgets/ShortcutsDialog.qml:75
 msgid "New Document"
 msgstr "Neues Dokument"
@@ -313,11 +314,11 @@ msgstr "Weiter"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["f0c62f58d70dae595357177e36d20be67afc3a7d604a64e7a102a2901c712673",
-# "contextual:16388fa7d0f4f7e22382e33f64103e057f8f122f6347d4ba1a6ac064531481b5"]]
+# [["b8fe61ec81984a9bfc0cf3dcbbc5f33ff16af2e700c8d1581c332e4976438a8e",
+# "contextual:fe10c2133c8293c3cc69e7931de6137e77f4bfbc76e255b03c8ad88cb03073f8"]]
 #: src/views/RecentView.qml:26
 msgid "No Recent Files"
-msgstr "Keine aktuellen Dateien"
+msgstr "Keine neuesten Dateien"
 
 #: src/main.cpp:39
 msgid "Nota"
@@ -334,11 +335,11 @@ msgstr "Dateien öffnen"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["86c38b0a00e425d9b1fa788dcaba19db6bbba54e0378d7b823d9a8a5341230a4",
-# "contextual:e9261742a9f6af109b0e0a1b4e178702669f80e0285f7c78b1b774315b70b2c6"]]
+# [["170bdbb5790e363ab05c0fbcd07798c3c003366d9787d24a82252088fc8db07b",
+# "contextual:1b5bbdb72632037e7c92d1adf4f957b13ee74c45289fbdfda9e20625961589dc"]]
 #: src/views/PlacesSidebar.qml:440
 msgid "Open Folder"
-msgstr "Ordner öffnen"
+msgstr "Ordnern öffnen"
 
 #: src/views/editor/Editor.qml:124
 msgid "Open Here"
@@ -351,7 +352,7 @@ msgstr "In neuer geteilter Ansicht öffnen"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["7555ddcff54605eb34c1f16f294d408c50365d3a22d190df0ba9fa2c3d86034f",
-# "contextual:68f7dd99dca404442cde172b9dad843086b11bf885062889a6e628e9595eed16"]]
+# "contextual:fdee36b6ad485a27e60ff14a44555e4ff7846efda677e1491cc011e649c5243c"]]
 #: src/views/editor/Editor.qml:134
 msgid "Open in New Tab"
 msgstr "In neuem Tab öffnen"
@@ -363,7 +364,7 @@ msgstr "Orte-Navigationsbereich"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["f489a6ba21a0c8a3f7407b106d02704a6f9d13e33ad86d7155dd1fa98ece1de7",
-# "contextual:06f5a692496abef1951e4de209de49cd5ebf25a3fc69dd64ca2ec7a576ec87aa"]]
+# "contextual:3554cfd6a5bf891d44601fffcfa11e6bdb05fb181d5b0160e2b5a71ac14a429e"]]
 #: src/views/widgets/SettingsDialog.qml:250
 msgid "Presets"
 msgstr "Voreinstellungen"
@@ -383,29 +384,29 @@ msgstr "Wiederherstellen"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["d7e126ee4ce48ac0a4d23160ca6a2f35bb4ecf406216efd19dd040b550910b67",
-# "contextual:dec121c10a39a5f512bb11de038f59ec12e9635b6351c202606a26bc66c3c7d9"]]
+# [["dd20c5e49f78eb1f59fb64b05cd8b71ed84d376cfe6fad0d014a15b286c8c807",
+# "contextual:c612569ccfd72764c49935330cbaad8d54125c358f534726cc0db726734a3004"]]
 #: src/views/widgets/SettingsDialog.qml:69
 msgid "Reopen the previously saved files and tab layout when launching Nota."
 msgstr ""
-"Beim Start von Nota werden die zuvor gespeicherten Dateien und die Tab-"
-"Anordnung wiederhergestellt."
+"Öffnen Sie bei Start von Nota die zuvor gespeicherten Dateien und die Tab-"
+"Anordnung wieder."
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["494905e681cce5160bbb6b3cfee8c7d9a49a63b9a6d3f83006a3155e37d42968",
-# "contextual:54158d6f3a6021498627acc7b283c38af70a0df4a07a0f95677837a3ba317eb0"]]
+# "contextual:f3c096d7a6ca4f65012e3bac83aa7e501b8346fc25470de533d6031dcf48792a"]]
 #: src/views/widgets/ShortcutsDialog.qml:203
 msgid "Replace"
 msgstr "Ersetzen"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["bcda15cd9baae22d070b8389adad3611b7af571d36be76d2470280cc0a13f353",
-# "contextual:ad6b0f1198f738d9c05d6fb9d537899c6904d3a867e900cf77ee8600e169c289"]]
+# [["c864de231a5f7c607c84234dc413328485b95a3d83f849d32114d023f9982bef",
+# "contextual:636c9d8520f7f28028bdcb60baf91086dfb277263a4c99c8a6f79d84448654ff"]]
 #: src/views/widgets/SettingsDialog.qml:68
 msgid "Restore Session"
-msgstr "Wiederherstellen der Sitzung"
+msgstr "Sitzung wiederherstellen"
 
 #: src/views/editor/EditorView.qml:755
 #: src/views/widgets/ShortcutsDialog.qml:151
@@ -415,7 +416,7 @@ msgstr "Speichern"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["6d38279793513cf9c5607a60b2ca01a932dd910a4df3648df385765871d7f7ba",
-# "contextual:1ed1d122cbc1a90eff07c699d61fc69299c7d5e1f871957c8d23f47ba8c45c50"]]
+# "contextual:ef7afb33e18a5b7bed45b65958f3b1f12ce109593089108ed57a0c773b9045b6"]]
 #: src/views/editor/EditorView.qml:763
 #: src/views/widgets/ShortcutsDialog.qml:168
 msgid "Save As"
@@ -424,34 +425,34 @@ msgstr "Als Datei speichern"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["c7aeab2cf52acb1e0641217295d763810895a75da2f0ae36a71da6ce77d2ebd5",
-# "contextual:75ca6342cec7a83d58d939ee4238503f87096c20021a0a8dfc966edd18f3ec7a"]]
+# "contextual:66de2202f8efb5347e5a8b710a52347399d128c983bce0a7427b524371354e0d"]]
 #: src/views/widgets/SettingsDialog.qml:327
 msgid "Select Color"
 msgstr "Farbe auswählen"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["88ed7d22d3b592422093c223f387d3f138866370f7da7672f5b5c68faa9eae2f",
-# "contextual:e45a296fa3e5f282a1ab7ccdd042c965a75f1ef54147843b32ce40b42d97a609"]]
+# [["e41dc1fba94fb34954733e946c9518eed655188dd73f99f958e6674ea96019d2",
+# "contextual:7ddb42034c8851033a33e851d1b0b41db9c62130a99c4110d718494f66a814e4"]]
 #: src/views/widgets/SettingsDialog.qml:222
 msgid "Select Editor Background"
-msgstr "Hintergrundfarbe des Editors auswählen"
+msgstr "Wählen Sie die Hintergrundfarbe des Editors aus"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["c6663f3063d7d7f14da024f760cfd3ba11f78f420203badb4f9c25c69a751bdb",
-# "contextual:b0c0201b2d261a3e2c488e5bb08f8847a223b3e4d247013c8feabe4506f7d0fa"]]
+# [["1b04f8662fa9135fafd9401a7a3b1ee0557383a61db1c29ccee8415038ecd617",
+# "contextual:38f36ccd982675fe0f416eea2d02a87e848b0f1abc3e5ec3ab0b16c660b29532"]]
 #: src/views/widgets/SettingsDialog.qml:251
 msgid "Select a background color from the palette."
-msgstr "Eine Hintergrundfarbe aus der Palette auswählen"
+msgstr "Wählen Sie eine Hintergrundfarbe aus der Palette aus."
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["583f392986f3dd00c3da12ff194a48812301d1441c62f83c4ece51e98fb168db",
-# "contextual:ab01b81865d9a9268e51e9c2d209fcbfc71dc155f127f4a70bfe9b312ebfca94"]]
+# [["e4b99fcdb10ae3a5787b13823af43194127a3ed2cd3ecbe6d6a1eccad0aa67c5",
+# "contextual:e1d7be6263fe9723dbdd73b55b3603b9176a0133ae2f399de66a572aef0f2346"]]
 #: src/views/widgets/SettingsDialog.qml:337
 msgid "Select a color scheme for the syntax highlight."
-msgstr "Eine Farbschemata für die Syntaxhervorhebung auswählen"
+msgstr "Wählen Sie ein Farbschema für die Syntaxhervorhebung aus."
 
 #: src/views/editor/EditorView.qml:609
 #: src/views/widgets/ShortcutsDialog.qml:126
@@ -469,27 +470,27 @@ msgstr "Ordner zuerst anzeigen"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["1016aa9e6ef5724140cefa18f6efc98211cd9eccfba5cee1258eb3633b63e2a4",
-# "contextual:4094874ff12a3e0807558b8e0acbf600071672be71dbf00e5804ba0c79216dd1"]]
+# [["deb611c62f94d169c37d3e449a5472405bc3ff281730ec7bd8e12a8675b5b75b",
+# "contextual:5d84ad85d3fe6112882e135a7d781f4bd6a129ee212a4da4f8ae04cea98bcee9"]]
 #: src/views/widgets/ShortcutsDialog.qml:109
 msgid "Show Shortcuts"
-msgstr "Anzeigen von Shortcuts"
+msgstr "Zeigen von Schnellzugriffsmenüs"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["fc202838eeb414773791c6634359531bd4a401c5cc0965ba6df8cdbbdc97a346",
-# "contextual:0b35c7834cff5374fa1df7ac4d93a2f4907a9530701d4ebb046dcbc34ecfc394"]]
+# [["29c79bbd5642eb815bf0718942726ce11ad4083381860c7ffdf6ca70744f3679",
+# "contextual:523fa6e8f1af9a7a161eeee791a3f7405933d666b44cfbb0f2fbbb087c3dd169"]]
 #: src/views/editor/EditorView.qml:722
 msgid "Show Side Bar"
-msgstr "Zeige Seitenaufklappung an"
+msgstr "Seitenleiste anzeigen"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["35dc17b5f71ad13fe27a5d0bdf6b932c876eeb3f4350f502f0bcf95cc74cee7b",
-# "contextual:3a1f2207e799c380750a4e6e38dcf0f4f44e97e6dd1a3a22527954f000ac41dc"]]
+# [["7f759666dffd9f7b25aed66fb211dd6570e9c03ae26af509b806cdd8063baaa4",
+# "contextual:8520c17d159bed411c3649aaaa7c0fc240a205aaf35ba7ee287b338db61dbcb5"]]
 #: src/views/editor/EditorView.qml:496
 msgid "Show Tabs"
-msgstr "Zeige Tabellen an"
+msgstr "Zeigen Tabellen an"
 
 #: src/views/PlacesSidebar.qml:464 src/views/widgets/ItemMenu.qml:35
 msgid "Show in Folder"
@@ -505,19 +506,19 @@ msgstr "Ansicht teilen"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["81f0f84cac88878ee59f4b663d6bee376e3d0b58e6fa7e3a18c7a3e6c20aee0a",
-# "contextual:235b09ac71a5fb39c82b7fb11f614e761a2882f2e4fcc23af681291337d72846"]]
+# [["304e23b3c1704ad3f90f436c943b9df60a1010a2f1690b35bd9c3e374ebc267e",
+# "contextual:e6b7b4ce809e7ce78dc236ad59ac359de96221c26a8de2527a7a0c869d7ab8a4"]]
 #: src/views/editor/EditorView.qml:330
 msgid "Start Writing"
-msgstr "Fangen Sie an zu schreiben"
+msgstr "Schreiben Sie jetzt开始"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["eb5e318a15d990c099a975f278a04ab80884f52d158addcbe6c2cd7fa4c9c0b9",
-# "contextual:57f493ac1550bd18d27ed6a50e8482d5c010b8704b827d251e000ccdca15eb3d"]]
+# [["10fb3eda57d69239c258be9bf9b211f9c3ccff73fff2f2752b9d536194f64838",
+# "contextual:d0a9e491b9ddc2a3b5e0c291266658720ee116566b8659494a5edf821532e941"]]
 #: src/views/widgets/SettingsDialog.qml:336
 msgid "Syntax Highlight Colors"
-msgstr "Farben für die Syntaxhervorhebung"
+msgstr "Syntax-Hervorhebungsfarben"
 
 #: src/views/widgets/SettingsDialog.qml:112
 msgid "Syntax Highlighting"
@@ -529,27 +530,27 @@ msgstr "Tabulator-Abstand"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["2cc8aed312ad05df8a64be70d233d7b37e5fc57ef8093389d9b2ebe292a858df",
-# "contextual:d1642e5ddea6cc0592b3dfb8220f5b2c8f58e124c1b99d60ca9d76cdf9ca8895"]]
+# [["0afcd0498374516ff096b464e50ebfb4041572fec0e5b6ec9a230744a1a192ef",
+# "contextual:9a938f448decdd3e11ee59ba954445aea0dda4556c4cef79e2b3aa4af4ca707d"]]
 #: src/views/widgets/ShortcutsDialog.qml:237
 msgid "Toggle Document Stats"
-msgstr "Wechseln zwischen Dokumentenstatistiken"
+msgstr "Dokumentenstatistiken ein-/ausschalten"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["e72ff2961dbe516678c625192ba88684b5c28f47055e57cf86b60e1325fa823a",
-# "contextual:1372cb830152662f78bbb54ddaf7b19de22f0b39c8802892bf350f590730ee3d"]]
+# [["0927b85d03318d7ad7edbb09b136e24c2b365bb9760c1f98922bdf8fb9a954da",
+# "contextual:cb76ce30045082b06e88ed80993284ab1f637dccdd3870032cab459100f3a5dc"]]
 #: src/views/editor/EditorView.qml:101 src/views/editor/EditorView.qml:378
 msgid "Toggle Side Bar"
-msgstr "Wechseln Sie die Seitenaufklappung um"
+msgstr "Seitenleiste ein-/ausblenden"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["71488235c21919355ce846e084329e4cfd701837bc4d9115ed2ce5f820a3e69b",
-# "contextual:3c969cd4179ea1fd5130a130b2068cbf1f2482a4ddccf7ee8ef52c3d4b856142"]]
+# [["3ea272be37f0cfea242955ded451f9207a4b8fbb48db19b5309f221a3416d866",
+# "contextual:797695970dbbc0c9a97ec6f44d68aaa17e55a468ed608ab05ce2a0be2eea138f"]]
 #: src/views/widgets/ShortcutsDialog.qml:262
 msgid "Toggle Split View"
-msgstr "Wechseln zwischen geteilten Ansichten"
+msgstr "Wechseln zwischen den Ansichtsmodi"
 
 #: src/views/PlacesSidebar.qml:256
 msgid "Type"
@@ -562,7 +563,7 @@ msgstr "Rückgängig"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["f97912a3c780036ad53d330c7129b066dba3237de3c3a4a8fa689f5950b797e6",
-# "contextual:86f783dfeed24e866493af664cb990d081175617ebd9024c53add7e525c16660"]]
+# "contextual:929561f7db3315ac853001c1e9da373ffbf735704100a32d40f20445dfbae355"]]
 #: src/main.qml:135
 msgid "Unsaved Files"
 msgstr "Ungespeicherte Dateien"
@@ -574,7 +575,7 @@ msgstr "Nach oben"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["9af6f401053f439781d695d8629d24689c21b15dc72bd991875db7b8e10b9d22",
-# "contextual:4dbc374fbfbcaad2444cb40d829ef67c4f753fa0a72cf7dba2d264ea5b1e6f0c"]]
+# "contextual:b37868a0a6ed204539343c31207bdea5a6b80aff8d13aa59362a7f312747303a"]]
 #: src/views/widgets/SettingsDialog.qml:284
 msgid "Use #RRGGBB format."
 msgstr "Verwenden Sie das #RRGGBB-Format."
@@ -582,7 +583,7 @@ msgstr "Verwenden Sie das #RRGGBB-Format."
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["a6d6105cf99c1b52bb62282b80acbbe1be70e9638d15acbf3899b16fd5479ff8",
-# "contextual:b47a58dbbebfd9a0ce7876b5de1fa3d35063a82f5baeff2b1a45f9186ac36310"]]
+# "contextual:cb576fac8a0f7fb904393f41b1de65005f7eaf819c897edb17b2807c8fbe885e"]]
 #: src/views/widgets/ShortcutsDialog.qml:255
 msgid "View"
 msgstr "Ansicht"
@@ -605,16 +606,16 @@ msgstr ""
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["3945cad0dadf865ebbfa11a3d26618c0d3ca5194fddb84418e4b84457f733f52",
-# "contextual:029d813f2ec257edc5ace826891382259813b154f944aec18bbfd092769e3665"]]
+# [["b8aa61f528c00d70a81c48569d0949383b2ebb8d50f33e3b36d105b3fd1f8238",
+# "contextual:e4ea7850a2014c78fd5d33eaa4a453c93aaa79b9991d420c5bbc4aa5367a1c87"]]
 #: src/views/editor/EditorView.qml:690
 msgid "e.g. 42"
-msgstr "z.B. 42"
+msgstr "e.g. 42"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["f2bb25115995132edacbe9201bd7bacfc7c9d71946fd77f0287daf9717e8e34b",
-# "contextual:6372d416fd39d578922c22b167b76f31ae981b63819630ddfff03088a6f1d5c9"]]
+# "contextual:02f08b91f09fb94f67b6fdff91ab8197da8375e322f72b4de156ca968db8937b"]]
 #: src/main.cpp:43
 msgid "© %1 Made by Nitrux | Built with MauiKit"
 msgstr "© %1 entwickelt von Nitrux | Erstellt mit MauiKit"
